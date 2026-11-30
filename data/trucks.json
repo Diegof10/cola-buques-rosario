@@ -1,72 +1,60 @@
 {
-  "updated_at": "2026-11-27T12:57:02.516444-03:00",
-  "date": "2026-11-27",
+  "updated_at": "2026-11-30T13:02:35.684396-03:00",
+  "date": "2026-11-30",
   "source": "williams",
-  "source_url": "https://www1.williamsagroservicios.com.ar/files/camiones/2026-11-27.xls",
+  "source_url": "https://www1.williamsagroservicios.com.ar/files/camiones/2026-11-30.xls",
   "source_note": "Rosario y aledaños, por producto real del informe. Fuente: Williams Agroservicios.",
   "source_label": "Fuente: Williams Agroservicios",
   "unit": "camiones",
-  "total_camiones": 5824,
+  "total_camiones": 3217,
   "total_tn": null,
   "by_product": [
     {
       "product": "trigo",
       "label": "Trigo",
-      "camiones": 2761
+      "camiones": 1583
     },
     {
       "product": "maiz",
       "label": "Maíz",
-      "camiones": 1199
+      "camiones": 789
     },
     {
       "product": "sorgo",
       "label": "Sorgo",
-      "camiones": 19
+      "camiones": 13
     },
     {
       "product": "cebada",
       "label": "Cebada",
-      "camiones": 72
+      "camiones": 91
     },
     {
       "product": "soja",
       "label": "Soja",
-      "camiones": 1762
+      "camiones": 733
     },
     {
       "product": "girasol",
       "label": "Girasol",
-      "camiones": 11
+      "camiones": 8
     }
   ],
   "by_zone": [
     {
       "zone": "Rosario y aledaños",
-      "camiones": 5824,
+      "camiones": 3217,
       "by_product": {
-        "trigo": 2761,
-        "maiz": 1199,
-        "sorgo": 19,
-        "cebada": 72,
-        "soja": 1762,
-        "girasol": 11
+        "trigo": 1583,
+        "maiz": 789,
+        "sorgo": 13,
+        "cebada": 91,
+        "soja": 733,
+        "girasol": 8
       }
     }
   ],
   "history_7d": [
-    {
-      "date": "2026-11-21",
-      "camiones": 3881
-    },
-    {
-      "date": "2026-11-22",
-      "camiones": 0
-    },
-    {
-      "date": "2026-11-23",
-      "camiones": 2205
-    },
     {
       "date": "2026-11-24",
       "camiones": 2718
@@ -82,119 +70,88 @@
     {
       "date": "2026-11-27",
       "camiones": 5824
+    },
+    {
+      "date": "2026-11-28",
+      "camiones": 5065
+    },
+    {
+      "date": "2026-11-29",
+      "camiones": 0
+    },
+    {
+      "date": "2026-11-30",
+      "camiones": 3217
     }
   ],
-  "national_total": 7831,
+  "national_total": 4702,
   "raw": {
     "page_month": "2026-11",
-    "date_cell": "2026-11-27",
+    "date_cell": "2026-11-30",
     "zones": {
-      "rosario": 5824,
-      "darsena": 275,
-      "necochea": 744,
-      "bahia_blanca": 988,
-      "zones_total": 7831
+      "rosario": 3217,
+      "darsena": 318,
+      "necochea": 350,
+      "bahia_blanca": 817,
+      "zones_total": 4702
     },
     "zones_by_product": {
       "rosario": {
-        "trigo": 2761,
-        "maiz": 1199,
-        "sorgo": 19,
-        "cebada": 72,
-        "soja": 1762,
-        "girasol": 11
+        "trigo": 1583,
+        "maiz": 789,
+        "sorgo": 13,
+        "cebada": 91,
+        "soja": 733,
+        "girasol": 8
       },
       "darsena": {
-        "trigo": 220,
-        "maiz": 55,
+        "trigo": 298,
+        "maiz": 20,
         "sorgo": 0,
         "cebada": 0,
         "soja": 0,
         "girasol": 0
       },
       "necochea": {
-        "trigo": 81,
-        "maiz": 290,
+        "trigo": 64,
+        "maiz": 120,
         "sorgo": 0,
-        "cebada": 35,
-        "soja": 302,
-        "girasol": 36
+        "cebada": 14,
+        "soja": 123,
+        "girasol": 29
       },
       "bahia_blanca": {
-        "trigo": 364,
-        "maiz": 424,
+        "trigo": 318,
+        "maiz": 441,
         "sorgo": 0,
-        "cebada": 20,
-        "soja": 180,
+        "cebada": 47,
+        "soja": 11,
         "girasol": 0
       }
     },
     "national_products": {
-      "trigo": 3426,
-      "maiz": 1968,
-      "sorgo": 19,
-      "cebada": 127,
-      "soja": 2244,
-      "girasol": 47
+      "trigo": 2263,
+      "maiz": 1370,
+      "sorgo": 13,
+      "cebada": 152,
+      "soja": 867,
+      "girasol": 37
     },
     "vagones": null,
     "vagones_source": null,
-    "days_parsed": 10,
+    "days_parsed": 9,
     "williams_days": [
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-30"
     ],
     "national_days": [
-      {
-        "date": "2026-11-17",
-        "products": {
-          "trigo": 1653,
-          "maiz": 1523,
-          "sorgo": 12,
-          "cebada": 72,
-          "soja": 1380,
-          "girasol": 61
-        },
-        "national_total": 4701,
-        "rosario": 3442,
-        "source": "williams"
-      },
-      {
-        "date": "2026-11-18",
-        "products": {
-          "trigo": 2024,
-          "maiz": 1788,
-          "sorgo": 9,
-          "cebada": 90,
-          "soja": 1264,
-          "girasol": 57
-        },
-        "national_total": 5232,
-        "rosario": 3867,
-        "source": "williams"
-      },
-      {
-        "date": "2026-11-19",
-        "products": {
-          "trigo": 1838,
-          "maiz": 1676,
-          "sorgo": 18,
-          "cebada": 108,
-          "soja": 1453,
-          "girasol": 57
-        },
-        "national_total": 5150,
-        "rosario": 3485,
-        "source": "williams"
-      },
       {
         "date": "2026-11-20",
         "products": {
@@ -291,6 +248,34 @@
         },
         "national_total": 7831,
         "rosario": 5824,
+        "source": "williams"
+      },
+      {
+        "date": "2026-11-28",
+        "products": {
+          "trigo": 3074,
+          "maiz": 1186,
+          "sorgo": 1,
+          "cebada": 168,
+          "soja": 1672,
+          "girasol": 0
+        },
+        "national_total": 6101,
+        "rosario": 5065,
+        "source": "williams"
+      },
+      {
+        "date": "2026-11-30",
+        "products": {
+          "trigo": 2263,
+          "maiz": 1370,
+          "sorgo": 13,
+          "cebada": 152,
+          "soja": 867,
+          "girasol": 37
+        },
+        "national_total": 4702,
+        "rosario": 3217,
         "source": "williams"
       }
     ]
