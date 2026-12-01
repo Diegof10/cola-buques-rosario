@@ -1,222 +1,15 @@
 {
-  "month": "2026-11",
-  "baseline_as_of": "2026-11-01",
+  "month": "2026-12",
+  "baseline_as_of": "2026-12-01",
   "days": {
-    "2026-11-02": {
-      "maiz": 1347,
-      "soja": 1193,
-      "trigo": 1050,
-      "girasol": 18,
-      "sorgo": 4,
-      "cebada": 79,
-      "national_total": 3691
-    },
-    "2026-11-03": {
-      "maiz": 2242,
-      "soja": 1882,
-      "trigo": 937,
-      "girasol": 32,
-      "sorgo": 0,
-      "cebada": 82,
-      "national_total": 5175
-    },
-    "2026-11-04": {
-      "maiz": 2094,
-      "soja": 1366,
-      "trigo": 935,
-      "girasol": 40,
-      "sorgo": 12,
-      "cebada": 78,
-      "national_total": 4525
-    },
-    "2026-11-05": {
-      "maiz": 2233,
-      "soja": 1598,
-      "trigo": 1284,
-      "girasol": 45,
-      "sorgo": 4,
-      "cebada": 97,
-      "national_total": 5261
-    },
-    "2026-11-06": {
-      "maiz": 2789,
-      "soja": 1890,
-      "trigo": 1024,
-      "girasol": 39,
-      "sorgo": 4,
-      "cebada": 111,
-      "national_total": 5857
-    },
-    "2026-11-09": {
-      "maiz": 652,
-      "soja": 483,
-      "trigo": 1019,
-      "girasol": 31,
-      "sorgo": 2,
-      "cebada": 1,
-      "national_total": 2188
-    },
-    "2026-11-10": {
-      "maiz": 1563,
-      "soja": 1019,
-      "trigo": 1606,
-      "girasol": 46,
-      "sorgo": 1,
-      "cebada": 28,
-      "national_total": 4263
-    },
-    "2026-11-11": {
-      "maiz": 1823,
-      "soja": 1327,
-      "trigo": 1578,
-      "girasol": 62,
-      "sorgo": 0,
-      "cebada": 60,
-      "national_total": 4850
-    },
-    "2026-11-12": {
-      "maiz": 2259,
-      "soja": 1958,
-      "trigo": 1892,
-      "girasol": 83,
-      "sorgo": 4,
-      "cebada": 132,
-      "national_total": 6328
-    },
-    "2026-11-13": {
-      "maiz": 2559,
-      "soja": 2276,
-      "trigo": 2132,
-      "girasol": 77,
-      "sorgo": 2,
-      "cebada": 158,
-      "national_total": 7204
-    },
-    "2026-11-14": {
-      "maiz": 1397,
-      "soja": 1455,
-      "trigo": 1334,
-      "girasol": 9,
-      "sorgo": 0,
-      "cebada": 62,
-      "national_total": 4257
-    },
-    "2026-11-16": {
-      "maiz": 998,
-      "soja": 754,
-      "trigo": 1301,
-      "girasol": 33,
-      "sorgo": 4,
-      "cebada": 86,
-      "national_total": 3176
-    },
-    "2026-11-17": {
-      "maiz": 1523,
-      "soja": 1380,
-      "trigo": 1653,
-      "girasol": 61,
-      "sorgo": 12,
-      "cebada": 72,
-      "national_total": 4701
-    },
-    "2026-11-18": {
-      "maiz": 1788,
-      "soja": 1264,
-      "trigo": 2024,
-      "girasol": 57,
-      "sorgo": 9,
-      "cebada": 90,
-      "national_total": 5232
-    },
-    "2026-11-19": {
-      "maiz": 1676,
-      "soja": 1453,
-      "trigo": 1838,
-      "girasol": 57,
-      "sorgo": 18,
-      "cebada": 108,
-      "national_total": 5150
-    },
-    "2026-11-20": {
-      "maiz": 2085,
-      "soja": 1653,
-      "trigo": 2336,
-      "girasol": 45,
-      "sorgo": 22,
-      "cebada": 119,
-      "national_total": 6260
-    },
-    "2026-11-21": {
-      "maiz": 1397,
-      "soja": 1474,
-      "trigo": 1855,
-      "girasol": 16,
-      "sorgo": 23,
-      "cebada": 65,
-      "national_total": 4830
-    },
-    "2026-11-23": {
-      "maiz": 451,
-      "soja": 518,
-      "trigo": 1380,
-      "girasol": 20,
-      "sorgo": 35,
-      "cebada": 0,
-      "national_total": 2404
-    },
-    "2026-11-24": {
-      "maiz": 1206,
-      "soja": 875,
-      "trigo": 1662,
-      "girasol": 47,
-      "sorgo": 22,
-      "cebada": 66,
-      "national_total": 3878
-    },
-    "2026-11-25": {
-      "maiz": 1514,
-      "soja": 1651,
-      "trigo": 1771,
-      "girasol": 35,
-      "sorgo": 38,
-      "cebada": 101,
-      "national_total": 5110
-    },
-    "2026-11-26": {
-      "maiz": 1820,
-      "soja": 1967,
-      "trigo": 2653,
+    "2026-12-01": {
+      "maiz": 1426,
+      "soja": 1120,
+      "trigo": 3391,
       "girasol": 53,
-      "sorgo": 12,
-      "cebada": 105,
-      "national_total": 6610
-    },
-    "2026-11-27": {
-      "maiz": 1968,
-      "soja": 2244,
-      "trigo": 3426,
-      "girasol": 47,
-      "sorgo": 19,
-      "cebada": 127,
-      "national_total": 7831
-    },
-    "2026-11-28": {
-      "maiz": 1186,
-      "soja": 1672,
-      "trigo": 3074,
-      "girasol": 0,
-      "sorgo": 1,
-      "cebada": 168,
-      "national_total": 6101
-    },
-    "2026-11-30": {
-      "maiz": 1370,
-      "soja": 867,
-      "trigo": 2263,
-      "girasol": 37,
-      "sorgo": 13,
-      "cebada": 152,
-      "national_total": 4702
+      "sorgo": 22,
+      "cebada": 237,
+      "national_total": 6249
     }
   },
   "history": {
@@ -780,7 +573,229 @@
         }
       },
       "updated_at": "2026-11-02T12:55:54.287774-03:00"
+    },
+    "2026-11": {
+      "baseline_as_of": "2026-11-01",
+      "days": {
+        "2026-11-02": {
+          "maiz": 1347,
+          "soja": 1193,
+          "trigo": 1050,
+          "girasol": 18,
+          "sorgo": 4,
+          "cebada": 79,
+          "national_total": 3691
+        },
+        "2026-11-03": {
+          "maiz": 2242,
+          "soja": 1882,
+          "trigo": 937,
+          "girasol": 32,
+          "sorgo": 0,
+          "cebada": 82,
+          "national_total": 5175
+        },
+        "2026-11-04": {
+          "maiz": 2094,
+          "soja": 1366,
+          "trigo": 935,
+          "girasol": 40,
+          "sorgo": 12,
+          "cebada": 78,
+          "national_total": 4525
+        },
+        "2026-11-05": {
+          "maiz": 2233,
+          "soja": 1598,
+          "trigo": 1284,
+          "girasol": 45,
+          "sorgo": 4,
+          "cebada": 97,
+          "national_total": 5261
+        },
+        "2026-11-06": {
+          "maiz": 2789,
+          "soja": 1890,
+          "trigo": 1024,
+          "girasol": 39,
+          "sorgo": 4,
+          "cebada": 111,
+          "national_total": 5857
+        },
+        "2026-11-09": {
+          "maiz": 652,
+          "soja": 483,
+          "trigo": 1019,
+          "girasol": 31,
+          "sorgo": 2,
+          "cebada": 1,
+          "national_total": 2188
+        },
+        "2026-11-10": {
+          "maiz": 1563,
+          "soja": 1019,
+          "trigo": 1606,
+          "girasol": 46,
+          "sorgo": 1,
+          "cebada": 28,
+          "national_total": 4263
+        },
+        "2026-11-11": {
+          "maiz": 1823,
+          "soja": 1327,
+          "trigo": 1578,
+          "girasol": 62,
+          "sorgo": 0,
+          "cebada": 60,
+          "national_total": 4850
+        },
+        "2026-11-12": {
+          "maiz": 2259,
+          "soja": 1958,
+          "trigo": 1892,
+          "girasol": 83,
+          "sorgo": 4,
+          "cebada": 132,
+          "national_total": 6328
+        },
+        "2026-11-13": {
+          "maiz": 2559,
+          "soja": 2276,
+          "trigo": 2132,
+          "girasol": 77,
+          "sorgo": 2,
+          "cebada": 158,
+          "national_total": 7204
+        },
+        "2026-11-14": {
+          "maiz": 1397,
+          "soja": 1455,
+          "trigo": 1334,
+          "girasol": 9,
+          "sorgo": 0,
+          "cebada": 62,
+          "national_total": 4257
+        },
+        "2026-11-16": {
+          "maiz": 998,
+          "soja": 754,
+          "trigo": 1301,
+          "girasol": 33,
+          "sorgo": 4,
+          "cebada": 86,
+          "national_total": 3176
+        },
+        "2026-11-17": {
+          "maiz": 1523,
+          "soja": 1380,
+          "trigo": 1653,
+          "girasol": 61,
+          "sorgo": 12,
+          "cebada": 72,
+          "national_total": 4701
+        },
+        "2026-11-18": {
+          "maiz": 1788,
+          "soja": 1264,
+          "trigo": 2024,
+          "girasol": 57,
+          "sorgo": 9,
+          "cebada": 90,
+          "national_total": 5232
+        },
+        "2026-11-19": {
+          "maiz": 1676,
+          "soja": 1453,
+          "trigo": 1838,
+          "girasol": 57,
+          "sorgo": 18,
+          "cebada": 108,
+          "national_total": 5150
+        },
+        "2026-11-20": {
+          "maiz": 2085,
+          "soja": 1653,
+          "trigo": 2336,
+          "girasol": 45,
+          "sorgo": 22,
+          "cebada": 119,
+          "national_total": 6260
+        },
+        "2026-11-21": {
+          "maiz": 1397,
+          "soja": 1474,
+          "trigo": 1855,
+          "girasol": 16,
+          "sorgo": 23,
+          "cebada": 65,
+          "national_total": 4830
+        },
+        "2026-11-23": {
+          "maiz": 451,
+          "soja": 518,
+          "trigo": 1380,
+          "girasol": 20,
+          "sorgo": 35,
+          "cebada": 0,
+          "national_total": 2404
+        },
+        "2026-11-24": {
+          "maiz": 1206,
+          "soja": 875,
+          "trigo": 1662,
+          "girasol": 47,
+          "sorgo": 22,
+          "cebada": 66,
+          "national_total": 3878
+        },
+        "2026-11-25": {
+          "maiz": 1514,
+          "soja": 1651,
+          "trigo": 1771,
+          "girasol": 35,
+          "sorgo": 38,
+          "cebada": 101,
+          "national_total": 5110
+        },
+        "2026-11-26": {
+          "maiz": 1820,
+          "soja": 1967,
+          "trigo": 2653,
+          "girasol": 53,
+          "sorgo": 12,
+          "cebada": 105,
+          "national_total": 6610
+        },
+        "2026-11-27": {
+          "maiz": 1968,
+          "soja": 2244,
+          "trigo": 3426,
+          "girasol": 47,
+          "sorgo": 19,
+          "cebada": 127,
+          "national_total": 7831
+        },
+        "2026-11-28": {
+          "maiz": 1186,
+          "soja": 1672,
+          "trigo": 3074,
+          "girasol": 0,
+          "sorgo": 1,
+          "cebada": 168,
+          "national_total": 6101
+        },
+        "2026-11-30": {
+          "maiz": 1370,
+          "soja": 867,
+          "trigo": 2263,
+          "girasol": 37,
+          "sorgo": 13,
+          "cebada": 152,
+          "national_total": 4702
+        }
+      },
+      "updated_at": "2026-11-30T13:02:35.685767-03:00"
     }
   },
-  "updated_at": "2026-11-30T13:02:35.685767-03:00"
+  "updated_at": "2026-12-01T13:02:09.923028-03:00"
 }
