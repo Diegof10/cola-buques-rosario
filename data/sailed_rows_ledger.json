@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-01T13:02:03.306957-03:00",
+  "updated_at": "2026-12-02T12:58:53.390876-03:00",
   "source": "NABSA sailedYYYYMMDD.xlsx (+ vessels_sailed_update.pdf / prior1–4)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "note": "Ledger acumulativo de filas SAILED NABSA. Histórico vía xlsx bajo /SAILED/sailedYYYYMMDD.xlsx; el PDF diario es rolling (~mes). Este JSON crece con cada refresh (dedupe) y alimenta sailed_destinations_ytd.json. No inventa meses faltantes.",
-  "row_count": 6460,
+  "row_count": 6484,
   "rows": {
     "2026-01-02|BOCHEM HOUSTON|SAN LORENZO|DEMPA SAN MARTIN|2080.00|SUN FLOWER OIL (HIGHOLEIC)|MEXICO": {
       "date": "2026-01-02",
@@ -66534,6 +66534,28 @@
       "origin": "ARGENTINA",
       "destination": "BRAZIL"
     },
+    "2026-11-11|AMIRA HANA|SAN LORENZO|SAN BENITO SAN LORENZO|24597.30|CORN|LIBYA": {
+      "date": "2026-11-11",
+      "tons": 24597.3,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "SAN BENITO SAN LORENZO",
+      "vessel": "AMIRA HANA",
+      "origin": "ARGENTINA",
+      "destination": "LIBYA"
+    },
+    "2026-11-11|AMIRA HANA|SAN LORENZO|SAN BENITO SAN LORENZO|6459.08|SOYBEANMEAL|LIBYA": {
+      "date": "2026-11-11",
+      "tons": 6459.08,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "SAN BENITO SAN LORENZO",
+      "vessel": "AMIRA HANA",
+      "origin": "ARGENTINA",
+      "destination": "LIBYA"
+    },
     "2026-11-11|ARETI.GR|SAN LORENZO|TERMINAL 6 SOUTH BERTH SAN MARTIN|17199.65|SOYBEANMEAL|IRELAND": {
       "date": "2026-11-11",
       "tons": 17199.65,
@@ -66841,6 +66863,39 @@
       "vessel": "ML SWALLOW",
       "origin": "ARGENTINA",
       "destination": "BRAZIL"
+    },
+    "2026-11-12|NORDIC COPENHAGEN|SAN LORENZO|ARAUCO ARGENTINA SAN MARTIN|2871.79|SOYBEAN OIL|TUNISIA": {
+      "date": "2026-11-12",
+      "tons": 2871.79,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "ARAUCO ARGENTINA SAN MARTIN",
+      "vessel": "NORDIC COPENHAGEN",
+      "origin": "BOLIVIA",
+      "destination": "TUNISIA"
+    },
+    "2026-11-12|NORDIC COPENHAGEN|SAN LORENZO|ARAUCO ARGENTINA SAN MARTIN|3825.00|SOYBEAN OIL|TUNISIA": {
+      "date": "2026-11-12",
+      "tons": 3825.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "ARAUCO ARGENTINA SAN MARTIN",
+      "vessel": "NORDIC COPENHAGEN",
+      "origin": "ARGENTINA",
+      "destination": "TUNISIA"
+    },
+    "2026-11-12|NORDIC COPENHAGEN|SAN LORENZO|ARAUCO ARGENTINA SAN MARTIN|803.21|SOYBEAN OIL|TUNISIA": {
+      "date": "2026-11-12",
+      "tons": 803.21,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "ARAUCO ARGENTINA SAN MARTIN",
+      "vessel": "NORDIC COPENHAGEN",
+      "origin": "PARAGUAY",
+      "destination": "TUNISIA"
     },
     "2026-11-12|OSLO PACIFIC|CAMPANA|EUROAMERICA TERMINAL CAMPANA|5970.00|RAW SUGAR|UNITED STATES": {
       "date": "2026-11-12",
@@ -70351,6 +70406,17 @@
       "origin": "ARGENTINA",
       "destination": "UNITED ARAB EMIRATES"
     },
+    "2026-11-26|PELAGIA|ROSARIO|ADM AGRO ARROYO SECO (EX TOEPFER)|50000.00|CORN|SAUDI ARABIA": {
+      "date": "2026-11-26",
+      "tons": 50000.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "ROSARIO",
+      "terminal": "ADM AGRO ARROYO SECO (EX TOEPFER)",
+      "vessel": "PELAGIA",
+      "origin": "ARGENTINA",
+      "destination": "SAUDI ARABIA"
+    },
     "2026-11-26|SCORPIO CONFIDENCE|NECOCHEA / QUEQUEN|BERTH 3 ELEVATOR (QUEQUEN) A.C.A. TERMINAL|20000.00|WHEAT|INDONESIA": {
       "date": "2026-11-26",
       "tons": 20000.0,
@@ -70482,6 +70548,28 @@
       "vessel": "FJ DALIA",
       "origin": "ARGENTINA",
       "destination": "BANGLADESH"
+    },
+    "2026-11-27|GOLDEN FELLOW|SAN LORENZO|RENOVA NORTH|11815.00|SOYBEANMEAL|SPAIN": {
+      "date": "2026-11-27",
+      "tons": 11815.0,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA NORTH",
+      "vessel": "GOLDEN FELLOW",
+      "origin": "ARGENTINA",
+      "destination": "SPAIN"
+    },
+    "2026-11-27|GOLDEN FELLOW|SAN LORENZO|RENOVA NORTH|37670.35|SOYBEANMEAL|SPAIN": {
+      "date": "2026-11-27",
+      "tons": 37670.35,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA NORTH",
+      "vessel": "GOLDEN FELLOW",
+      "origin": "ARGENTINA",
+      "destination": "SPAIN"
     },
     "2026-11-27|HUAN HANG SHUN DA|SAN LORENZO|A.C.A. TIMBUES|45215.61|SOYA BEAN|CHINA": {
       "date": "2026-11-27",
@@ -70747,6 +70835,17 @@
       "origin": "ARGENTINA",
       "destination": "KENYA"
     },
+    "2026-11-28|BC ARMONIA|SAN LORENZO|PAMPA SAN MARTIN|27400.00|WHEAT|ALGERIA": {
+      "date": "2026-11-28",
+      "tons": 27400.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "SAN LORENZO",
+      "terminal": "PAMPA SAN MARTIN",
+      "vessel": "BC ARMONIA",
+      "origin": "ARGENTINA",
+      "destination": "ALGERIA"
+    },
     "2026-11-28|CAPETAN COSTAS S|BAHIA BLANCA|ADM AGRO (EX TOEPFER BAHIA BLANCA)|20819.00|SOYA BEAN|CHINA": {
       "date": "2026-11-28",
       "tons": 20819.0,
@@ -70824,6 +70923,39 @@
       "origin": "URUGUAY",
       "destination": "BRAZIL"
     },
+    "2026-11-28|PS IMABARI|SAN LORENZO|RENOVA NORTH|3145.00|SOYBEAN OIL|INDIA": {
+      "date": "2026-11-28",
+      "tons": 3145.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA NORTH",
+      "vessel": "PS IMABARI",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
+    "2026-11-28|PS IMABARI|SAN LORENZO|RENOVA NORTH|3966.00|SOYBEAN OIL|INDIA": {
+      "date": "2026-11-28",
+      "tons": 3966.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA NORTH",
+      "vessel": "PS IMABARI",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
+    "2026-11-28|PS IMABARI|SAN LORENZO|RENOVA NORTH|4889.00|SOYBEAN OIL|INDIA": {
+      "date": "2026-11-28",
+      "tons": 4889.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA NORTH",
+      "vessel": "PS IMABARI",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
     "2026-11-28|SAGA FORTUNE|NUEVA PALMIRA(R.O.U.)|ONTUR EXTERNAL PIER|16000.00|WOOD PULP|NOT AVAILABLE": {
       "date": "2026-11-28",
       "tons": 16000.0,
@@ -70867,6 +70999,17 @@
       "vessel": "SOUTH SPIRIT",
       "origin": "ARGENTINA",
       "destination": "YEMEN"
+    },
+    "2026-11-28|SWIFT HANGZHOU|SAN LORENZO|SAN BENITO SAN LORENZO|47365.60|SOYBEANMEAL|POLAND": {
+      "date": "2026-11-28",
+      "tons": 47365.6,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "SAN BENITO SAN LORENZO",
+      "vessel": "SWIFT HANGZHOU",
+      "origin": "ARGENTINA",
+      "destination": "POLAND"
     },
     "2026-11-29|BERGE SNAEFELL|NUEVA PALMIRA(R.O.U.)|ANP (SOUTH SECTION)|7000.00|FERTILIZER SOLID|NOT AVAILABLE": {
       "date": "2026-11-29",
@@ -71022,6 +71165,17 @@
       "origin": "ARGENTINA",
       "destination": "NETHERLANDS"
     },
+    "2026-11-30|ACACIA|NECOCHEA / QUEQUEN|BERTH 6 (QUEQUEN) (TERMINAL QUEQUEN)|15300.00|SUN FLOWER OIL|INDIA": {
+      "date": "2026-11-30",
+      "tons": 15300.0,
+      "cargo_raw": "SUN FLOWER OIL",
+      "commodity": "girasol",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 6 (QUEQUEN) (TERMINAL QUEQUEN)",
+      "vessel": "ACACIA",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
     "2026-11-30|AGIOS FANOURIOS|RAMALLO|BUNGE FERTILIZERS - OIL RAMALLO|8907.00|FERTILIZER SOLID|ARGENTINA": {
       "date": "2026-11-30",
       "tons": 8907.0,
@@ -71033,6 +71187,39 @@
       "origin": "UNITED STATES",
       "destination": "ARGENTINA"
     },
+    "2026-11-30|AQUA ECO|SAN LORENZO|T.F.A. SAN MARTIN|2100.00|SULPHURIC ACID|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 2100.0,
+      "cargo_raw": "SULPHURIC ACID",
+      "commodity": "otro",
+      "port": "SAN LORENZO",
+      "terminal": "T.F.A. SAN MARTIN",
+      "vessel": "AQUA ECO",
+      "origin": "CHILE",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|AQUA ECO|SAN LORENZO|T.F.A. SAN MARTIN|6087.09|SULPHURIC ACID|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 6087.09,
+      "cargo_raw": "SULPHURIC ACID",
+      "commodity": "otro",
+      "port": "SAN LORENZO",
+      "terminal": "T.F.A. SAN MARTIN",
+      "vessel": "AQUA ECO",
+      "origin": "CHILE",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|ATHINA ZAFIRAKIS|SAN LORENZO|RENOVA SOUTH|49137.76|SOYBEANMEAL|INDONESIA": {
+      "date": "2026-11-30",
+      "tons": 49137.76,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA SOUTH",
+      "vessel": "ATHINA ZAFIRAKIS",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
     "2026-11-30|ES VANQUISH|SAN NICOLAS|SIDERAR COMMERCIAL BERTH B (QUAY NORTH) INGENIERO BUITRAGO|30000.00|STEEL BAR|ARGENTINA": {
       "date": "2026-11-30",
       "tons": 30000.0,
@@ -71043,6 +71230,17 @@
       "vessel": "ES VANQUISH",
       "origin": "BRAZIL",
       "destination": "ARGENTINA"
+    },
+    "2026-11-30|ISE HARMONY|NUEVA PALMIRA(R.O.U.)|TGU (ANP NORTH SECTION)|16498.00|CANOLA|CHILE": {
+      "date": "2026-11-30",
+      "tons": 16498.0,
+      "cargo_raw": "CANOLA",
+      "commodity": "otro",
+      "port": "NUEVA PALMIRA(R.O.U.)",
+      "terminal": "TGU (ANP NORTH SECTION)",
+      "vessel": "ISE HARMONY",
+      "origin": "URUGUAY",
+      "destination": "CHILE"
     },
     "2026-11-30|SHAKESPEARE BAY|BAHIA BLANCA|LDC GRAIN TERMINAL PUERTO GALVAN|23064.30|MALT|BRAZIL": {
       "date": "2026-11-30",
@@ -71065,6 +71263,72 @@
       "vessel": "STAR ASTRID",
       "origin": "ARGENTINA",
       "destination": "NETHERLANDS"
+    },
+    "2026-11-30|VALENTINA|NECOCHEA / QUEQUEN|BERTH 12  (NECOCHEA) (PIER DOCE S.A. TERMINAL)|1100.00|DAP|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 1100.0,
+      "cargo_raw": "DAP",
+      "commodity": "otro",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 12  (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
+      "vessel": "VALENTINA",
+      "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|VALENTINA|NECOCHEA / QUEQUEN|BERTH 12  (NECOCHEA) (PIER DOCE S.A. TERMINAL)|1650.00|DAP|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 1650.0,
+      "cargo_raw": "DAP",
+      "commodity": "otro",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 12  (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
+      "vessel": "VALENTINA",
+      "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|VALENTINA|NECOCHEA / QUEQUEN|BERTH 12  (NECOCHEA) (PIER DOCE S.A. TERMINAL)|5801.00|DAP|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 5801.0,
+      "cargo_raw": "DAP",
+      "commodity": "otro",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 12  (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
+      "vessel": "VALENTINA",
+      "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|VALENTINA|NECOCHEA / QUEQUEN|BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)|1100.00|DAP|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 1100.0,
+      "cargo_raw": "DAP",
+      "commodity": "otro",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
+      "vessel": "VALENTINA",
+      "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|VALENTINA|NECOCHEA / QUEQUEN|BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)|1650.00|DAP|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 1650.0,
+      "cargo_raw": "DAP",
+      "commodity": "otro",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
+      "vessel": "VALENTINA",
+      "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
+    },
+    "2026-11-30|VALENTINA|NECOCHEA / QUEQUEN|BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)|5801.00|DAP|ARGENTINA": {
+      "date": "2026-11-30",
+      "tons": 5801.0,
+      "cargo_raw": "DAP",
+      "commodity": "otro",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
+      "vessel": "VALENTINA",
+      "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
     }
   }
 }

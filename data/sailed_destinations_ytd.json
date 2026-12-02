@@ -2,7 +2,7 @@
   "year": 2026,
   "from": "2026-01-02",
   "through": "2026-11-30",
-  "updated_at": "2026-12-01T13:02:03.358796-03:00",
+  "updated_at": "2026-12-02T12:58:53.433509-03:00",
   "source": "sailed_rows_ledger.json (NABSA sailed xlsx archive + vessels_sailed_update.pdf + priors)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "unit": "t",
@@ -31,14 +31,14 @@
     {
       "key": "saudi arabia",
       "label": "Arabia Saudita",
-      "tons": 5420952.13,
-      "count": 208
+      "tons": 5470952.13,
+      "count": 209
     },
     {
       "key": "indonesia",
       "label": "Indonesia",
-      "tons": 5107714.16,
-      "count": 181
+      "tons": 5156851.92,
+      "count": 182
     },
     {
       "key": "brazil",
@@ -55,14 +55,14 @@
     {
       "key": "india",
       "label": "India",
-      "tons": 4104544.69,
-      "count": 461
+      "tons": 4131844.69,
+      "count": 465
     },
     {
       "key": "algeria",
       "label": "Argelia",
-      "tons": 3623085.0,
-      "count": 118
+      "tons": 3650485.0,
+      "count": 119
     },
     {
       "key": "chile",
@@ -119,16 +119,16 @@
       "count": 79
     },
     {
+      "key": "spain",
+      "label": "España",
+      "tons": 1532250.3,
+      "count": 90
+    },
+    {
       "key": "ireland",
       "label": "Irlanda",
       "tons": 1513040.24,
       "count": 149
-    },
-    {
-      "key": "spain",
-      "label": "España",
-      "tons": 1482764.95,
-      "count": 88
     },
     {
       "key": "netherlands",
@@ -155,16 +155,16 @@
       "count": 42
     },
     {
+      "key": "poland",
+      "label": "Polonia",
+      "tons": 921329.95,
+      "count": 34
+    },
+    {
       "key": "iraq",
       "label": "Irak",
       "tons": 884579.99,
       "count": 29
-    },
-    {
-      "key": "poland",
-      "label": "Polonia",
-      "tons": 873964.35,
-      "count": 33
     },
     {
       "key": "greece",
@@ -241,8 +241,8 @@
     {
       "key": "tunisia",
       "label": "Túnez",
-      "tons": 454671.97,
-      "count": 28
+      "tons": 462171.97,
+      "count": 31
     },
     {
       "key": "iran (islamic republic of)",
@@ -259,8 +259,8 @@
     {
       "key": "libya",
       "label": "Libia",
-      "tons": 362796.17,
-      "count": 21
+      "tons": 393852.55,
+      "count": 23
     },
     {
       "key": "taiwan (republic of china)",
@@ -591,8 +591,8 @@
   "ar_count": 4,
   "unknown_tons": 1634179.19,
   "unknown_count": 66,
-  "ignored_non_grain_tn": 22182470.36,
-  "ignored_non_grain_count": 1323,
-  "total_export_tons": 102267945.41,
-  "rows": 5137
+  "ignored_non_grain_tn": 22224257.45,
+  "ignored_non_grain_count": 1332,
+  "total_export_tons": 102557190.5,
+  "rows": 5152
 }
