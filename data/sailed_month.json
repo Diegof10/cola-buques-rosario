@@ -1,260 +1,28 @@
 {
-  "month": "2026-11",
-  "updated_at": "2026-12-02T12:58:53.416172-03:00",
+  "month": "2026-12",
+  "updated_at": "2026-12-03T13:02:50.029136-03:00",
   "source": "NABSA vessels_sailed_update.pdf",
   "source_url": "https://www.nabsa.com.ar/assets/vessels_sailed_update.pdf",
   "products": {
-    "maiz": 2931113.41,
-    "soja": 4351742.14,
-    "trigo": 1693538.96,
-    "girasol": 194702.23,
-    "sorgo": 28453.0,
-    "cebada": 40834.62
+    "maiz": 106799.82,
+    "soja": 30000.0,
+    "trigo": 22000.0,
+    "girasol": 0.0,
+    "sorgo": 0.0,
+    "cebada": 0.0
   },
   "by_day": {
-    "2026-11-01": {
-      "maiz": 138870.63,
-      "soja": 212511.13,
-      "trigo": 0.0,
+    "2026-12-01": {
+      "maiz": 106799.82,
+      "soja": 30000.0,
+      "trigo": 22000.0,
       "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-02": {
-      "maiz": 141911.69,
-      "soja": 149197.78,
-      "trigo": 3076.0,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-03": {
-      "maiz": 116567.68,
-      "soja": 166248.6,
-      "trigo": 28000.0,
-      "girasol": 50119.0,
-      "sorgo": 0.0,
-      "cebada": 10000.0
-    },
-    "2026-11-04": {
-      "maiz": 351305.55,
-      "soja": 117274.46,
-      "trigo": 6170.93,
-      "girasol": 0.0,
-      "sorgo": 28453.0,
-      "cebada": 10700.0
-    },
-    "2026-11-05": {
-      "maiz": 107550.23,
-      "soja": 160173.27,
-      "trigo": 105779.47,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-06": {
-      "maiz": 120147.36,
-      "soja": 173312.76,
-      "trigo": 31080.0,
-      "girasol": 925.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-07": {
-      "maiz": 117605.16,
-      "soja": 129733.95,
-      "trigo": 31518.0,
-      "girasol": 29490.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-08": {
-      "maiz": 100082.02,
-      "soja": 96920.0,
-      "trigo": 53856.63,
-      "girasol": 591.48,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-09": {
-      "maiz": 131905.9,
-      "soja": 146060.63,
-      "trigo": 71302.02,
-      "girasol": 8254.56,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-10": {
-      "maiz": 36772.0,
-      "soja": 59905.48,
-      "trigo": 83817.0,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-11": {
-      "maiz": 260457.16,
-      "soja": 191594.08,
-      "trigo": 27654.02,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-12": {
-      "maiz": 38999.96,
-      "soja": 110800.44,
-      "trigo": 24899.82,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-13": {
-      "maiz": 30589.97,
-      "soja": 185491.68,
-      "trigo": 0.0,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-14": {
-      "maiz": 95354.48,
-      "soja": 224493.61,
-      "trigo": 34319.94,
-      "girasol": 17799.81,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-15": {
-      "maiz": 75804.51,
-      "soja": 164018.48,
-      "trigo": 57122.0,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-16": {
-      "maiz": 72950.1,
-      "soja": 126435.26,
-      "trigo": 171458.82,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-17": {
-      "maiz": 87017.02,
-      "soja": 239354.08,
-      "trigo": 72287.87,
-      "girasol": 9700.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-18": {
-      "maiz": 145803.77,
-      "soja": 153232.65,
-      "trigo": 27495.0,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-19": {
-      "maiz": 111959.53,
-      "soja": 141785.99,
-      "trigo": 27310.0,
-      "girasol": 8380.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-20": {
-      "maiz": 53297.81,
-      "soja": 142044.2,
-      "trigo": 74299.49,
-      "girasol": 3400.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-21": {
-      "maiz": 63892.25,
-      "soja": 222465.71,
-      "trigo": 140099.96,
-      "girasol": 7895.15,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-22": {
-      "maiz": 66256.08,
-      "soja": 86648.7,
-      "trigo": 0.0,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-23": {
-      "maiz": 33745.94,
-      "soja": 143015.1,
-      "trigo": 94410.71,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-24": {
-      "maiz": 49231.73,
-      "soja": 144508.96,
-      "trigo": 59514.02,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 20134.62
-    },
-    "2026-11-25": {
-      "maiz": 97019.93,
-      "soja": 58467.2,
-      "trigo": 116704.64,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-26": {
-      "maiz": 96099.91,
-      "soja": 135856.5,
-      "trigo": 85055.2,
-      "girasol": 16847.23,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-27": {
-      "maiz": 56006.94,
-      "soja": 295676.85,
-      "trigo": 75491.36,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-28": {
-      "maiz": 83246.45,
-      "soja": 107684.01,
-      "trigo": 100449.99,
-      "girasol": 0.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-29": {
-      "maiz": 50661.65,
-      "soja": 17692.82,
-      "trigo": 90366.07,
-      "girasol": 20070.0,
-      "sorgo": 0.0,
-      "cebada": 0.0
-    },
-    "2026-11-30": {
-      "maiz": 0.0,
-      "soja": 49137.76,
-      "trigo": 0.0,
-      "girasol": 21230.0,
       "sorgo": 0.0,
       "cebada": 0.0
     }
   },
-  "rows_in_month": 613,
-  "ignored_otro_tn": 3003313.62,
+  "rows_in_month": 8,
+  "ignored_otro_tn": 104500.0,
   "unit": "t",
   "note": "Suma de toneladas SAILED NABSA (todas las filas del PDF) por commodity en el mes calendario. Complejo soja (meal/oil/bean) → soja; sun flower → girasol. Productos 'otro' no restan del stock de granos.",
   "history": {
@@ -295,6 +63,19 @@
       },
       "rows_in_month": 650,
       "updated_at": "2026-12-02T12:58:53.417113-03:00",
+      "source": "sailed_rows_ledger.json"
+    },
+    "2026-11": {
+      "products": {
+        "maiz": 3039296.51,
+        "soja": 4645633.71,
+        "trigo": 1827259.85,
+        "girasol": 212152.23,
+        "sorgo": 28453.0,
+        "cebada": 60969.24
+      },
+      "rows_in_month": 652,
+      "updated_at": "2026-12-03T13:02:50.032112-03:00",
       "source": "sailed_rows_ledger.json"
     }
   }

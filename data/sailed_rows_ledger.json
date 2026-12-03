@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-02T12:58:53.390876-03:00",
+  "updated_at": "2026-12-03T13:02:50.001266-03:00",
   "source": "NABSA sailedYYYYMMDD.xlsx (+ vessels_sailed_update.pdf / prior1–4)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "note": "Ledger acumulativo de filas SAILED NABSA. Histórico vía xlsx bajo /SAILED/sailedYYYYMMDD.xlsx; el PDF diario es rolling (~mes). Este JSON crece con cada refresh (dedupe) y alimenta sailed_destinations_ytd.json. No inventa meses faltantes.",
-  "row_count": 6484,
+  "row_count": 6492,
   "rows": {
     "2026-01-02|BOCHEM HOUSTON|SAN LORENZO|DEMPA SAN MARTIN|2080.00|SUN FLOWER OIL (HIGHOLEIC)|MEXICO": {
       "date": "2026-01-02",
@@ -71328,6 +71328,94 @@
       "terminal": "BERTH 12 (NECOCHEA) (PIER DOCE S.A. TERMINAL)",
       "vessel": "VALENTINA",
       "origin": "RUSSIAN FEDERATION",
+      "destination": "ARGENTINA"
+    },
+    "2026-12-01|HONG FU|DEL GUAZU|DEL GUAZU TERMINAL DEL GUAZU PIER 1/2|30000.00|SOYA BEAN|CHINA": {
+      "date": "2026-12-01",
+      "tons": 30000.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "DEL GUAZU",
+      "terminal": "DEL GUAZU TERMINAL DEL GUAZU PIER 1/2",
+      "vessel": "HONG FU",
+      "origin": "ARGENTINA",
+      "destination": "CHINA"
+    },
+    "2026-12-01|IPSWICH BAY|LIMA|DELTA DOCK LIMA|35000.00|CORN|PERU": {
+      "date": "2026-12-01",
+      "tons": 35000.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "LIMA",
+      "terminal": "DELTA DOCK LIMA",
+      "vessel": "IPSWICH BAY",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
+    },
+    "2026-12-01|JOHNNY CASH|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|22000.00|WHEAT|VIETNAM": {
+      "date": "2026-12-01",
+      "tons": 22000.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE",
+      "vessel": "JOHNNY CASH",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
+    "2026-12-01|KESARIA|SAN LORENZO|COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)|49799.82|CORN|VIETNAM": {
+      "date": "2026-12-01",
+      "tons": 49799.82,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+      "vessel": "KESARIA",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
+    "2026-12-01|RUBY STAR|BAHIA BLANCA|ADM AGRO (EX TOEPFER BAHIA BLANCA)|22000.00|CORN|SAUDI ARABIA": {
+      "date": "2026-12-01",
+      "tons": 22000.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "BAHIA BLANCA",
+      "terminal": "ADM AGRO (EX TOEPFER BAHIA BLANCA)",
+      "vessel": "RUBY STAR",
+      "origin": "ARGENTINA",
+      "destination": "SAUDI ARABIA"
+    },
+    "2026-12-01|SAGA FORTUNE|MONTEVIDEO(R.O.U)|UPM TERMINAL|12000.00|WOOD PULP|CHINA": {
+      "date": "2026-12-01",
+      "tons": 12000.0,
+      "cargo_raw": "WOOD PULP",
+      "commodity": "otro",
+      "port": "MONTEVIDEO(R.O.U)",
+      "terminal": "UPM TERMINAL",
+      "vessel": "SAGA FORTUNE",
+      "origin": "URUGUAY",
+      "destination": "CHINA"
+    },
+    "2026-12-01|SAGA HOSAN|MONTEVIDEO(R.O.U)|UPM TERMINAL|47500.00|WOOD PULP|CHINA": {
+      "date": "2026-12-01",
+      "tons": 47500.0,
+      "cargo_raw": "WOOD PULP",
+      "commodity": "otro",
+      "port": "MONTEVIDEO(R.O.U)",
+      "terminal": "UPM TERMINAL",
+      "vessel": "SAGA HOSAN",
+      "origin": "URUGUAY",
+      "destination": "CHINA"
+    },
+    "2026-12-02|SAPHIRA|SAN NICOLAS|SIDERAR IRON ORE) BERTH A (QUAY SOUTH) INGENIERO BUITRAGO|45000.00|IRON ORE|ARGENTINA": {
+      "date": "2026-12-02",
+      "tons": 45000.0,
+      "cargo_raw": "IRON ORE",
+      "commodity": "otro",
+      "port": "SAN NICOLAS",
+      "terminal": "SIDERAR IRON ORE) BERTH A (QUAY SOUTH) INGENIERO BUITRAGO",
+      "vessel": "SAPHIRA",
+      "origin": "BRAZIL",
       "destination": "ARGENTINA"
     }
   }
