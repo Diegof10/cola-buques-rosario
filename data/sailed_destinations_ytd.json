@@ -2,7 +2,7 @@
   "year": 2026,
   "from": "2026-01-02",
   "through": "2026-12-03",
-  "updated_at": "2026-12-04T12:56:49.790058-03:00",
+  "updated_at": "2026-12-07T12:55:27.037404-03:00",
   "source": "sailed_rows_ledger.json (NABSA sailed xlsx archive + vessels_sailed_update.pdf + priors)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "unit": "t",
@@ -37,8 +37,8 @@
     {
       "key": "indonesia",
       "label": "Indonesia",
-      "tons": 5156851.92,
-      "count": 182
+      "tons": 5191191.92,
+      "count": 183
     },
     {
       "key": "brazil",
@@ -49,8 +49,8 @@
     {
       "key": "malaysia",
       "label": "Malasia",
-      "tons": 4195950.06,
-      "count": 180
+      "tons": 4212445.38,
+      "count": 181
     },
     {
       "key": "india",
@@ -61,14 +61,14 @@
     {
       "key": "algeria",
       "label": "Argelia",
-      "tons": 3650485.0,
-      "count": 119
+      "tons": 3716479.89,
+      "count": 121
     },
     {
       "key": "chile",
       "label": "Chile",
-      "tons": 3578800.71,
-      "count": 194
+      "tons": 3618751.71,
+      "count": 196
     },
     {
       "key": "morocco",
@@ -109,8 +109,8 @@
     {
       "key": "bangladesh",
       "label": "Bangladesh",
-      "tons": 1943840.6,
-      "count": 108
+      "tons": 1983323.7,
+      "count": 112
     },
     {
       "key": "italy",
@@ -199,8 +199,8 @@
     {
       "key": "senegal",
       "label": "Senegal",
-      "tons": 601757.8,
-      "count": 36
+      "tons": 607757.8,
+      "count": 37
     },
     {
       "key": "guatemala",
@@ -293,6 +293,12 @@
       "count": 32
     },
     {
+      "key": "kenya",
+      "label": "Kenya",
+      "tons": 294471.36,
+      "count": 10
+    },
+    {
       "key": "germany",
       "label": "Alemania",
       "tons": 281306.7,
@@ -315,12 +321,6 @@
       "label": "Dinamarca",
       "tons": 256389.59,
       "count": 17
-    },
-    {
-      "key": "kenya",
-      "label": "Kenya",
-      "tons": 252324.05,
-      "count": 9
     },
     {
       "key": "bulgaria",
@@ -485,6 +485,18 @@
       "count": 10
     },
     {
+      "key": "cape verde",
+      "label": "Cape Verde",
+      "tons": 45320.0,
+      "count": 4
+    },
+    {
+      "key": "guinea",
+      "label": "Guinea",
+      "tons": 45103.62,
+      "count": 8
+    },
+    {
       "key": "brunei",
       "label": "Brunei",
       "tons": 38150.0,
@@ -503,18 +515,6 @@
       "count": 2
     },
     {
-      "key": "guinea",
-      "label": "Guinea",
-      "tons": 32103.62,
-      "count": 7
-    },
-    {
-      "key": "cape verde",
-      "label": "Cape Verde",
-      "tons": 30320.0,
-      "count": 3
-    },
-    {
       "key": "lithuania",
       "label": "Lituania",
       "tons": 27096.78,
@@ -527,10 +527,22 @@
       "count": 2
     },
     {
+      "key": "liberia",
+      "label": "Liberia",
+      "tons": 19798.42,
+      "count": 4
+    },
+    {
       "key": "tanzania",
       "label": "Tanzania",
       "tons": 17750.0,
       "count": 1
+    },
+    {
+      "key": "nigeria",
+      "label": "Nigeria",
+      "tons": 16750.0,
+      "count": 2
     },
     {
       "key": "honduras",
@@ -542,18 +554,6 @@
       "key": "cuba",
       "label": "Cuba",
       "tons": 12000.0,
-      "count": 2
-    },
-    {
-      "key": "nigeria",
-      "label": "Nigeria",
-      "tons": 11750.0,
-      "count": 1
-    },
-    {
-      "key": "liberia",
-      "label": "Liberia",
-      "tons": 8800.0,
       "count": 2
     },
     {
@@ -591,8 +591,8 @@
   "ar_count": 4,
   "unknown_tons": 1634179.19,
   "unknown_count": 66,
-  "ignored_non_grain_tn": 22386338.48,
-  "ignored_non_grain_count": 1337,
-  "total_export_tons": 103021575.15,
-  "rows": 5172
+  "ignored_non_grain_tn": 22399888.48,
+  "ignored_non_grain_count": 1339,
+  "total_export_tons": 103309985.19,
+  "rows": 5189
 }
