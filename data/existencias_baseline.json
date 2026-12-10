@@ -253,6 +253,29 @@
       },
       "fetched_at": "2026-11-03T13:01:40.219370-03:00",
       "source": "auto: scripts/refresh_data.py (tabla MAGyP)"
+    },
+    "2026-12": {
+      "as_of": "2026-12-01",
+      "products": {
+        "maiz": 22485245,
+        "soja": 14351456,
+        "trigo": 7978018,
+        "girasol": 584921,
+        "sorgo": 433418,
+        "cebada": 792643
+      },
+      "cebada_detail": {
+        "cervecera": 505087,
+        "forrajera": 276975,
+        "malteria": 10581
+      },
+      "notes": {
+        "maiz": "maíz común (excluye flynt/pisingallo de la serie principal)",
+        "trigo": "trigo pan (excluye candeal de la serie principal)",
+        "cebada": "suma cervecera + forrajera + maltería"
+      },
+      "fetched_at": "2026-12-10T12:54:19.864783-03:00",
+      "source": "auto: scripts/refresh_data.py (tabla MAGyP)"
     }
   }
 }
