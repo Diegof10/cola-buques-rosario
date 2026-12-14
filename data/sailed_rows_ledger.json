@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-11T12:59:38.598253-03:00",
+  "updated_at": "2026-12-14T13:00:09.570231-03:00",
   "source": "NABSA sailedYYYYMMDD.xlsx (+ vessels_sailed_update.pdf / prior1–4)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "note": "Ledger acumulativo de filas SAILED NABSA. Histórico vía xlsx bajo /SAILED/sailedYYYYMMDD.xlsx; el PDF diario es rolling (~mes). Este JSON crece con cada refresh (dedupe) y alimenta sailed_destinations_ytd.json. No inventa meses faltantes.",
-  "row_count": 6635,
+  "row_count": 6656,
   "rows": {
     "2026-01-02|BOCHEM HOUSTON|SAN LORENZO|DEMPA SAN MARTIN|2080.00|SUN FLOWER OIL (HIGHOLEIC)|MEXICO": {
       "date": "2026-01-02",
@@ -72232,6 +72232,17 @@
       "origin": "ARGENTINA",
       "destination": "ALGERIA"
     },
+    "2026-12-05|MILOS I|SAN LORENZO|LDC TIMBUES|46900.00|CORN|VIETNAM": {
+      "date": "2026-12-05",
+      "tons": 46900.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "LDC TIMBUES",
+      "vessel": "MILOS I",
+      "origin": "PARAGUAY",
+      "destination": "VIETNAM"
+    },
     "2026-12-05|NEW ISLAND|ROSARIO|LDC TERMINAL GRAL. LAGOS|32999.41|WHEAT|ALGERIA": {
       "date": "2026-12-05",
       "tons": 32999.41,
@@ -72650,6 +72661,17 @@
       "origin": "ARGENTINA",
       "destination": "SOUTH AFRICA"
     },
+    "2026-12-08|ATLAS S|SAN LORENZO|DEMPA SAN MARTIN|32100.00|WHEAT|BRAZIL": {
+      "date": "2026-12-08",
+      "tons": 32100.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "SAN LORENZO",
+      "terminal": "DEMPA SAN MARTIN",
+      "vessel": "ATLAS S",
+      "origin": "ARGENTINA",
+      "destination": "BRAZIL"
+    },
     "2026-12-08|EGRET BULKER|MONTEVIDEO(R.O.U)|PIER C|11000.00|RICE|SPAIN": {
       "date": "2026-12-08",
       "tons": 11000.0,
@@ -72815,6 +72837,17 @@
       "origin": "ARGENTINA",
       "destination": "SOUTH AFRICA"
     },
+    "2026-12-08|SOLAR SHERIDAN|SAN LORENZO|SAN BENITO SAN LORENZO|4000.00|SUN FLOWER OIL|INDIA": {
+      "date": "2026-12-08",
+      "tons": 4000.0,
+      "cargo_raw": "SUN FLOWER OIL",
+      "commodity": "girasol",
+      "port": "SAN LORENZO",
+      "terminal": "SAN BENITO SAN LORENZO",
+      "vessel": "SOLAR SHERIDAN",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
     "2026-12-08|TORM ALEXANDRA|ROSARIO|CARGILL VGG VILLA GOBERNADOR GALVEZ|15200.00|SOYBEAN OIL|MOROCCO": {
       "date": "2026-12-08",
       "tons": 15200.0,
@@ -72825,6 +72858,17 @@
       "vessel": "TORM ALEXANDRA",
       "origin": "ARGENTINA",
       "destination": "MOROCCO"
+    },
+    "2026-12-08|UNITY HARMONY|SAN LORENZO|A.C.A. TIMBUES|32398.50|WHEAT|ALGERIA": {
+      "date": "2026-12-08",
+      "tons": 32398.5,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "SAN LORENZO",
+      "terminal": "A.C.A. TIMBUES",
+      "vessel": "UNITY HARMONY",
+      "origin": "ARGENTINA",
+      "destination": "ALGERIA"
     },
     "2026-12-09|BERGE SNAEFELL|ROSARIO|CARGILL PUNTA ALVEAR|32998.48|WHEAT|BRAZIL": {
       "date": "2026-12-09",
@@ -72870,6 +72914,17 @@
       "origin": "ARGENTINA",
       "destination": "INDONESIA"
     },
+    "2026-12-09|DS SOFIE BULKER|ROSARIO|LDC TERMINAL GRAL. LAGOS|16000.00|WHEAT|ALGERIA": {
+      "date": "2026-12-09",
+      "tons": 16000.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "ROSARIO",
+      "terminal": "LDC TERMINAL GRAL. LAGOS",
+      "vessel": "DS SOFIE BULKER",
+      "origin": "ARGENTINA",
+      "destination": "ALGERIA"
+    },
     "2026-12-09|FEDERAL CLYDE|SAN LORENZO|COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)|10000.00|WHEAT|BRAZIL": {
       "date": "2026-12-09",
       "tons": 10000.0,
@@ -72913,6 +72968,39 @@
       "vessel": "JERA",
       "origin": "ARGENTINA",
       "destination": "FRANCE"
+    },
+    "2026-12-10|ALPHA SPIRIT|BAHIA BLANCA|BERTHS 2 / 3 BUNGE (EX VITERRA EX MORENO) PUERTO GALVÁN|14050.00|WHEAT|INDONESIA": {
+      "date": "2026-12-10",
+      "tons": 14050.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "BERTHS 2 / 3 BUNGE (EX VITERRA EX MORENO) PUERTO GALVÁN",
+      "vessel": "ALPHA SPIRIT",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
+    "2026-12-10|BERGE GALDHOPIGGEN|SAN LORENZO|RENOVA SOUTH|33318.84|SOYBEANMEAL|INDONESIA": {
+      "date": "2026-12-10",
+      "tons": 33318.84,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA SOUTH",
+      "vessel": "BERGE GALDHOPIGGEN",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
+    "2026-12-10|GREAT CLOVER|BAHIA BLANCA|LDC GRAIN TERMINAL PUERTO GALVAN|20350.00|CORN|BANGLADESH": {
+      "date": "2026-12-10",
+      "tons": 20350.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "BAHIA BLANCA",
+      "terminal": "LDC GRAIN TERMINAL PUERTO GALVAN",
+      "vessel": "GREAT CLOVER",
+      "origin": "ARGENTINA",
+      "destination": "BANGLADESH"
     },
     "2026-12-10|HAFNIA AZOTIC|SAN LORENZO|SAN BENITO SAN LORENZO|2000.00|SOYBEAN OIL|EGYPT": {
       "date": "2026-12-10",
@@ -72969,6 +73057,94 @@
       "origin": "ARGENTINA",
       "destination": "FRANCE"
     },
+    "2026-12-10|LADY DIMITRA|ROSARIO|CARGILL PUNTA ALVEAR|30674.53|CORN|GUATEMALA": {
+      "date": "2026-12-10",
+      "tons": 30674.53,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "ROSARIO",
+      "terminal": "CARGILL PUNTA ALVEAR",
+      "vessel": "LADY DIMITRA",
+      "origin": "ARGENTINA",
+      "destination": "GUATEMALA"
+    },
+    "2026-12-10|LEMAN TRADER|BAHIA BLANCA|CARGILL TERMINAL PUERTO INGENIERO WHITE|20400.00|CORN|MALAYSIA": {
+      "date": "2026-12-10",
+      "tons": 20400.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "BAHIA BLANCA",
+      "terminal": "CARGILL TERMINAL PUERTO INGENIERO WHITE",
+      "vessel": "LEMAN TRADER",
+      "origin": "ARGENTINA",
+      "destination": "MALAYSIA"
+    },
+    "2026-12-10|ORIONIS|ROSARIO|LDC VGOIL BERTH GRAL. LAGOS|11000.00|NEUTRALIZED SOYBEAN OIL|NIGERIA": {
+      "date": "2026-12-10",
+      "tons": 11000.0,
+      "cargo_raw": "NEUTRALIZED SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "ROSARIO",
+      "terminal": "LDC VGOIL BERTH GRAL. LAGOS",
+      "vessel": "ORIONIS",
+      "origin": "ARGENTINA",
+      "destination": "NIGERIA"
+    },
+    "2026-12-10|SALVINIA|SAN LORENZO|TERMINAL 6 NORTH BERTH SAN MARTIN|8355.23|CORN|GUINEA": {
+      "date": "2026-12-10",
+      "tons": 8355.23,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "TERMINAL 6 NORTH BERTH SAN MARTIN",
+      "vessel": "SALVINIA",
+      "origin": "ARGENTINA",
+      "destination": "GUINEA"
+    },
+    "2026-12-10|SALVINIA|SAN LORENZO|TERMINAL 6 NORTH BERTH SAN MARTIN|9260.50|CORN|GUINEA": {
+      "date": "2026-12-10",
+      "tons": 9260.5,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "TERMINAL 6 NORTH BERTH SAN MARTIN",
+      "vessel": "SALVINIA",
+      "origin": "PARAGUAY",
+      "destination": "GUINEA"
+    },
+    "2026-12-10|SOLAR SHERIDAN|SAN LORENZO|COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)|1000.00|SUN FLOWER OIL|MOZAMBIQUE": {
+      "date": "2026-12-10",
+      "tons": 1000.0,
+      "cargo_raw": "SUN FLOWER OIL",
+      "commodity": "girasol",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+      "vessel": "SOLAR SHERIDAN",
+      "origin": "ARGENTINA",
+      "destination": "MOZAMBIQUE"
+    },
+    "2026-12-10|SOLAR SHERIDAN|SAN LORENZO|COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)|16000.00|SOYBEAN OIL|INDIA": {
+      "date": "2026-12-10",
+      "tons": 16000.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+      "vessel": "SOLAR SHERIDAN",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
+    "2026-12-10|SOLAR SHERIDAN|SAN LORENZO|COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)|2500.00|SOYBEAN OIL|MOZAMBIQUE": {
+      "date": "2026-12-10",
+      "tons": 2500.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+      "vessel": "SOLAR SHERIDAN",
+      "origin": "ARGENTINA",
+      "destination": "MOZAMBIQUE"
+    },
     "2026-12-10|STAR EVELINA|SAN LORENZO|TERMINAL 6 SOUTH BERTH SAN MARTIN|21049.40|CORN|VIETNAM": {
       "date": "2026-12-10",
       "tons": 21049.4,
@@ -72990,6 +73166,61 @@
       "vessel": "STAR EVELINA",
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
+    },
+    "2026-12-11|AFRICAN JUNIPER|SAN LORENZO|COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)|11700.84|CORN|MAURITIUS": {
+      "date": "2026-12-11",
+      "tons": 11700.84,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)",
+      "vessel": "AFRICAN JUNIPER",
+      "origin": "ARGENTINA",
+      "destination": "MAURITIUS"
+    },
+    "2026-12-11|AFRICAN JUNIPER|SAN LORENZO|COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)|3612.22|SOYBEANMEAL|MAURITIUS": {
+      "date": "2026-12-11",
+      "tons": 3612.22,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)",
+      "vessel": "AFRICAN JUNIPER",
+      "origin": "ARGENTINA",
+      "destination": "MAURITIUS"
+    },
+    "2026-12-11|ALPHA SPIRIT|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|3252.00|WHEAT|INDONESIA": {
+      "date": "2026-12-11",
+      "tons": 3252.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE",
+      "vessel": "ALPHA SPIRIT",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
+    "2026-12-11|BOKA|SAN LORENZO|DEMPA SAN MARTIN|32200.00|WHEAT|ALGERIA": {
+      "date": "2026-12-11",
+      "tons": 32200.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "SAN LORENZO",
+      "terminal": "DEMPA SAN MARTIN",
+      "vessel": "BOKA",
+      "origin": "ARGENTINA",
+      "destination": "ALGERIA"
+    },
+    "2026-12-11|MOUNT HIKURANGI|ROSARIO|CARGILL VGG VILLA GOBERNADOR GALVEZ|26240.52|SOYBEANMEAL|GHANA": {
+      "date": "2026-12-11",
+      "tons": 26240.52,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "ROSARIO",
+      "terminal": "CARGILL VGG VILLA GOBERNADOR GALVEZ",
+      "vessel": "MOUNT HIKURANGI",
+      "origin": "ARGENTINA",
+      "destination": "GHANA"
     }
   }
 }

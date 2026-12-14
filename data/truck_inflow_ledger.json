@@ -91,6 +91,33 @@
       "sorgo": 5,
       "cebada": 326,
       "national_total": 5308
+    },
+    "2026-12-12": {
+      "maiz": 1097,
+      "soja": 1035,
+      "trigo": 1877,
+      "girasol": 27,
+      "sorgo": 1,
+      "cebada": 86,
+      "national_total": 4123
+    },
+    "2026-12-13": {
+      "maiz": 79,
+      "soja": 373,
+      "trigo": 1076,
+      "girasol": 15,
+      "sorgo": 0,
+      "cebada": 8,
+      "national_total": 1551
+    },
+    "2026-12-14": {
+      "maiz": 963,
+      "soja": 662,
+      "trigo": 1104,
+      "girasol": 50,
+      "sorgo": 10,
+      "cebada": 189,
+      "national_total": 2978
     }
   },
   "history": {
@@ -878,5 +905,5 @@
       "updated_at": "2026-11-30T13:02:35.685767-03:00"
     }
   },
-  "updated_at": "2026-12-11T12:59:46.473726-03:00"
+  "updated_at": "2026-12-14T13:00:16.136113-03:00"
 }
