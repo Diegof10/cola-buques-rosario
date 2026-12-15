@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-14T13:00:09.626985-03:00",
+  "updated_at": "2026-12-15T12:56:00.246488-03:00",
   "source": "NABSA vessels_sailed_update.pdf",
   "source_url": "https://www.nabsa.com.ar/assets/vessels_sailed_update.pdf",
   "products": {
@@ -155,7 +155,7 @@
         "cebada": 60969.24
       },
       "rows_in_month": 652,
-      "updated_at": "2026-12-14T13:00:09.635697-03:00",
+      "updated_at": "2026-12-15T12:56:00.247543-03:00",
       "source": "sailed_rows_ledger.json"
     }
   }

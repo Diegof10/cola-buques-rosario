@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T13:00:11.638718-03:00",
-  "live": true,
+  "updated_at": "2026-12-15T12:56:02.250712-03:00",
+  "live": false,
   "parse_ok": true,
   "source": "NABSA vessel_update.pdf",
   "source_url": "https://www.nabsa.com.ar/assets/vessel_update.pdf",
@@ -10,7 +10,7 @@
     "header": "Line Up: December 11, 2026 Circ.Nbr.: 230",
     "circular": "230"
   },
-  "sailed_pdf": true,
+  "sailed_pdf": false,
   "counts": {
     "all": 281,
     "up_river": 204,
