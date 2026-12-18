@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-17T12:58:08.621555-03:00",
+  "updated_at": "2026-12-18T13:02:25.057086-03:00",
   "source": "NABSA sailedYYYYMMDD.xlsx (+ vessels_sailed_update.pdf / prior1–4)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "note": "Ledger acumulativo de filas SAILED NABSA. Histórico vía xlsx bajo /SAILED/sailedYYYYMMDD.xlsx; el PDF diario es rolling (~mes). Este JSON crece con cada refresh (dedupe) y alimenta sailed_destinations_ytd.json. No inventa meses faltantes.",
-  "row_count": 6738,
+  "row_count": 6759,
   "rows": {
     "2026-01-02|BOCHEM HOUSTON|SAN LORENZO|DEMPA SAN MARTIN|2080.00|SUN FLOWER OIL (HIGHOLEIC)|MEXICO": {
       "date": "2026-01-02",
@@ -73376,6 +73376,17 @@
       "origin": "ARGENTINA",
       "destination": "ALGERIA"
     },
+    "2026-12-11|ELANDRA CYPRESS|ZARATE|KM 171 RIO PARANA GUAZU|18000.00|NAPHTHA|PARAGUAY": {
+      "date": "2026-12-11",
+      "tons": 18000.0,
+      "cargo_raw": "NAPHTHA",
+      "commodity": "otro",
+      "port": "ZARATE",
+      "terminal": "KM 171 RIO PARANA GUAZU",
+      "vessel": "ELANDRA CYPRESS",
+      "origin": "UNITED STATES",
+      "destination": "PARAGUAY"
+    },
     "2026-12-11|GNG CONCORD 2|BAHIA BLANCA|ADM AGRO (EX TOEPFER BAHIA BLANCA)|21999.65|WHEAT|CHINA": {
       "date": "2026-12-11",
       "tons": 21999.65,
@@ -73761,6 +73772,17 @@
       "origin": "ARGENTINA",
       "destination": "MOROCCO"
     },
+    "2026-12-13|SAKIZAYA UNICORN|BAHIA BLANCA|BERTHS 2 / 3 BUNGE (EX VITERRA EX MORENO) PUERTO GALVÁN|38160.00|CORN|VIETNAM": {
+      "date": "2026-12-13",
+      "tons": 38160.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "BAHIA BLANCA",
+      "terminal": "BERTHS 2 / 3 BUNGE (EX VITERRA EX MORENO) PUERTO GALVÁN",
+      "vessel": "SAKIZAYA UNICORN",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
     "2026-12-13|SIROCO|ROSARIO|LDC TERMINAL GRAL. LAGOS|31158.83|WHEAT|ALGERIA": {
       "date": "2026-12-13",
       "tons": 31158.83,
@@ -74102,6 +74124,28 @@
       "origin": "ARGENTINA",
       "destination": "EGYPT"
     },
+    "2026-12-15|RED AZALEA|NUEVA PALMIRA(R.O.U.)|ANP (SOUTH SECTION)|5500.00|FERTILIZER SOLID|URUGUAY": {
+      "date": "2026-12-15",
+      "tons": 5500.0,
+      "cargo_raw": "FERTILIZER SOLID",
+      "commodity": "otro",
+      "port": "NUEVA PALMIRA(R.O.U.)",
+      "terminal": "ANP (SOUTH SECTION)",
+      "vessel": "RED AZALEA",
+      "origin": "NOT AVAILABLE",
+      "destination": "URUGUAY"
+    },
+    "2026-12-15|SAKIZAYA UNICORN|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|33574.00|CORN|VIETNAM": {
+      "date": "2026-12-15",
+      "tons": 33574.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "BAHIA BLANCA",
+      "terminal": "TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE",
+      "vessel": "SAKIZAYA UNICORN",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
     "2026-12-15|SUMMER LADY|MONTEVIDEO(R.O.U)|PIER C|10050.00|FERTILIZER SOLID|URUGUAY": {
       "date": "2026-12-15",
       "tons": 10050.0,
@@ -74113,6 +74157,149 @@
       "origin": "NETHERLANDS",
       "destination": "URUGUAY"
     },
+    "2026-12-16|AIN AL SAROOJ|NUEVA PALMIRA(R.O.U.)|TERMINAL NAVIOS SOUTH|49970.68|IRON ORE|CHINA": {
+      "date": "2026-12-16",
+      "tons": 49970.68,
+      "cargo_raw": "IRON ORE",
+      "commodity": "otro",
+      "port": "NUEVA PALMIRA(R.O.U.)",
+      "terminal": "TERMINAL NAVIOS SOUTH",
+      "vessel": "AIN AL SAROOJ",
+      "origin": "BRAZIL",
+      "destination": "CHINA"
+    },
+    "2026-12-16|BOCHEM NEW ORLEANS|MONTEVIDEO(R.O.U)|PIER B (MONTEVIDEO)|10000.00|TALLOW|NOT AVAILABLE": {
+      "date": "2026-12-16",
+      "tons": 10000.0,
+      "cargo_raw": "TALLOW",
+      "commodity": "otro",
+      "port": "MONTEVIDEO(R.O.U)",
+      "terminal": "PIER B (MONTEVIDEO)",
+      "vessel": "BOCHEM NEW ORLEANS",
+      "origin": "URUGUAY",
+      "destination": "NOT AVAILABLE"
+    },
+    "2026-12-16|CARNELIAN CONFIDENCE|SAN LORENZO|COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)|34900.83|CORN|PERU": {
+      "date": "2026-12-16",
+      "tons": 34900.83,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+      "vessel": "CARNELIAN CONFIDENCE",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
+    },
+    "2026-12-16|CARNELIAN CONFIDENCE|SAN LORENZO|COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)|34900.84|CORN|PERU": {
+      "date": "2026-12-16",
+      "tons": 34900.84,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+      "vessel": "CARNELIAN CONFIDENCE",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
+    },
+    "2026-12-16|CONCORDIA|BAHIA BLANCA|CARGILL TERMINAL PUERTO INGENIERO WHITE|20900.01|WHEAT|INDONESIA": {
+      "date": "2026-12-16",
+      "tons": 20900.01,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "CARGILL TERMINAL PUERTO INGENIERO WHITE",
+      "vessel": "CONCORDIA",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
+    "2026-12-16|CSSC YUAN JING|ROSARIO|CARGILL PUNTA ALVEAR|31699.72|CORN|VIETNAM": {
+      "date": "2026-12-16",
+      "tons": 31699.72,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "ROSARIO",
+      "terminal": "CARGILL PUNTA ALVEAR",
+      "vessel": "CSSC YUAN JING",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
+    "2026-12-16|DUCHESS LILY|LIMA|DELTA DOCK LIMA|42515.00|WHEAT|INDONESIA": {
+      "date": "2026-12-16",
+      "tons": 42515.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "LIMA",
+      "terminal": "DELTA DOCK LIMA",
+      "vessel": "DUCHESS LILY",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
+    "2026-12-16|JIANGMEN TRADER|NUEVA PALMIRA(R.O.U.)|TERMINAL NAVIOS NORTH|25000.00|SOYBEANMEAL|NOT AVAILABLE": {
+      "date": "2026-12-16",
+      "tons": 25000.0,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "NUEVA PALMIRA(R.O.U.)",
+      "terminal": "TERMINAL NAVIOS NORTH",
+      "vessel": "JIANGMEN TRADER",
+      "origin": "PARAGUAY",
+      "destination": "NOT AVAILABLE"
+    },
+    "2026-12-16|KATANA GALAXY|SAN LORENZO|RENOVA SOUTH|3805.00|SOYBEAN OIL|MOZAMBIQUE": {
+      "date": "2026-12-16",
+      "tons": 3805.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA SOUTH",
+      "vessel": "KATANA GALAXY",
+      "origin": "ARGENTINA",
+      "destination": "MOZAMBIQUE"
+    },
+    "2026-12-16|KATANA GALAXY|SAN LORENZO|RENOVA SOUTH|4200.00|SOYBEAN OIL|INDIA": {
+      "date": "2026-12-16",
+      "tons": 4200.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA SOUTH",
+      "vessel": "KATANA GALAXY",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
+    "2026-12-16|KATANA GALAXY|SAN LORENZO|RENOVA SOUTH|4995.00|SOYBEAN OIL|MOZAMBIQUE": {
+      "date": "2026-12-16",
+      "tons": 4995.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA SOUTH",
+      "vessel": "KATANA GALAXY",
+      "origin": "ARGENTINA",
+      "destination": "MOZAMBIQUE"
+    },
+    "2026-12-16|KATANA GALAXY|SAN LORENZO|RENOVA SOUTH|6000.00|SOYBEAN OIL|INDIA": {
+      "date": "2026-12-16",
+      "tons": 6000.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA SOUTH",
+      "vessel": "KATANA GALAXY",
+      "origin": "ARGENTINA",
+      "destination": "INDIA"
+    },
+    "2026-12-16|SARUS CRANE|SAN LORENZO|MINERA ALUMBRERA SAN MARTIN|6573.00|SOYBEAN OIL|PERU": {
+      "date": "2026-12-16",
+      "tons": 6573.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "MINERA ALUMBRERA SAN MARTIN",
+      "vessel": "SARUS CRANE",
+      "origin": "PARAGUAY",
+      "destination": "PERU"
+    },
     "2026-12-16|TREASURE STAR|SAN LORENZO|SAN BENITO SAN LORENZO|7999.46|SOYA HULL PELLETS|NETHERLANDS": {
       "date": "2026-12-16",
       "tons": 7999.46,
@@ -74123,6 +74310,50 @@
       "vessel": "TREASURE STAR",
       "origin": "ARGENTINA",
       "destination": "NETHERLANDS"
+    },
+    "2026-12-17|MARCO|DEL GUAZU|DEL GUAZU TERMINAL DEL GUAZU PIER 1/2|47679.00|WHEAT|THAILAND": {
+      "date": "2026-12-17",
+      "tons": 47679.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "DEL GUAZU",
+      "terminal": "DEL GUAZU TERMINAL DEL GUAZU PIER 1/2",
+      "vessel": "MARCO",
+      "origin": "ARGENTINA",
+      "destination": "THAILAND"
+    },
+    "2026-12-17|MTM SAVANNAH|MONTEVIDEO(R.O.U)|UPM TERMINAL|8000.00|CAUSTIC SODA|URUGUAY": {
+      "date": "2026-12-17",
+      "tons": 8000.0,
+      "cargo_raw": "CAUSTIC SODA",
+      "commodity": "otro",
+      "port": "MONTEVIDEO(R.O.U)",
+      "terminal": "UPM TERMINAL",
+      "vessel": "MTM SAVANNAH",
+      "origin": "NOT AVAILABLE",
+      "destination": "URUGUAY"
+    },
+    "2026-12-17|SANTA VALENTINA|BAHIA BLANCA|LDC GRAIN TERMINAL PUERTO GALVAN|18180.00|WHEAT|BANGLADESH": {
+      "date": "2026-12-17",
+      "tons": 18180.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "LDC GRAIN TERMINAL PUERTO GALVAN",
+      "vessel": "SANTA VALENTINA",
+      "origin": "ARGENTINA",
+      "destination": "BANGLADESH"
+    },
+    "2026-12-17|SARUS CRANE|SAN LORENZO|RENOVA NORTH|5200.00|SOYBEAN OIL|PERU": {
+      "date": "2026-12-17",
+      "tons": 5200.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "RENOVA NORTH",
+      "vessel": "SARUS CRANE",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
     }
   }
 }
