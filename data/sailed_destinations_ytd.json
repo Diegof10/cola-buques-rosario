@@ -2,7 +2,7 @@
   "year": 2026,
   "from": "2026-01-02",
   "through": "2026-12-17",
-  "updated_at": "2026-12-18T13:02:25.106995-03:00",
+  "updated_at": "2026-12-21T12:56:48.132938-03:00",
   "source": "sailed_rows_ledger.json (NABSA sailed xlsx archive + vessels_sailed_update.pdf + priors)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "unit": "t",
@@ -13,8 +13,8 @@
     {
       "key": "vietnam",
       "label": "Vietnam",
-      "tons": 13779579.3,
-      "count": 462
+      "tons": 13796339.3,
+      "count": 464
     },
     {
       "key": "china",
@@ -31,8 +31,8 @@
     {
       "key": "indonesia",
       "label": "Indonesia",
-      "tons": 5585469.54,
-      "count": 195
+      "tons": 5682442.26,
+      "count": 197
     },
     {
       "key": "saudi arabia",
@@ -61,8 +61,8 @@
     {
       "key": "algeria",
       "label": "Argelia",
-      "tons": 4010586.51,
-      "count": 132
+      "tons": 4040370.54,
+      "count": 133
     },
     {
       "key": "chile",
@@ -151,8 +151,8 @@
     {
       "key": "jordan",
       "label": "Jordan",
-      "tons": 1077162.35,
-      "count": 42
+      "tons": 1121161.37,
+      "count": 43
     },
     {
       "key": "iraq",
@@ -175,8 +175,8 @@
     {
       "key": "united arab emir",
       "label": "Emiratos Árabes",
-      "tons": 786483.13,
-      "count": 40
+      "tons": 794483.13,
+      "count": 41
     },
     {
       "key": "venezuela",
@@ -223,8 +223,8 @@
     {
       "key": "oman",
       "label": "Omán",
-      "tons": 518660.28,
-      "count": 40
+      "tons": 526660.28,
+      "count": 41
     },
     {
       "key": "angola",
@@ -281,22 +281,28 @@
       "count": 14
     },
     {
+      "key": "kenya",
+      "label": "Kenya",
+      "tons": 349256.36,
+      "count": 13
+    },
+    {
       "key": "dominican repub",
       "label": "Rep. Dominicana",
-      "tons": 325080.28,
-      "count": 49
+      "tons": 336380.82,
+      "count": 50
     },
     {
       "key": "puerto rico",
       "label": "Puerto Rico",
-      "tons": 310606.39,
-      "count": 32
+      "tons": 326357.17,
+      "count": 33
     },
     {
-      "key": "kenya",
-      "label": "Kenya",
-      "tons": 306171.36,
-      "count": 11
+      "key": "ivory coast (cote d`ivoire)",
+      "label": "Ivory Coast (cote D`ivoire)",
+      "tons": 285572.06,
+      "count": 18
     },
     {
       "key": "germany",
@@ -309,12 +315,6 @@
       "label": "South Africa",
       "tons": 279994.95,
       "count": 20
-    },
-    {
-      "key": "ivory coast (cote d`ivoire)",
-      "label": "Ivory Coast (cote D`ivoire)",
-      "tons": 276971.66,
-      "count": 17
     },
     {
       "key": "el salvador",
@@ -413,6 +413,12 @@
       "count": 8
     },
     {
+      "key": "cameroon",
+      "label": "Camerún",
+      "tons": 105677.98,
+      "count": 7
+    },
+    {
       "key": "congo",
       "label": "Congo",
       "tons": 96852.95,
@@ -423,12 +429,6 @@
       "label": "Singapur",
       "tons": 91032.99,
       "count": 3
-    },
-    {
-      "key": "cameroon",
-      "label": "Camerún",
-      "tons": 89377.98,
-      "count": 6
     },
     {
       "key": "marroco",
@@ -485,16 +485,16 @@
       "count": 2
     },
     {
+      "key": "nigeria",
+      "label": "Nigeria",
+      "tons": 53750.0,
+      "count": 6
+    },
+    {
       "key": "madagascar",
       "label": "Madagascar",
       "tons": 47700.0,
       "count": 10
-    },
-    {
-      "key": "nigeria",
-      "label": "Nigeria",
-      "tons": 46250.0,
-      "count": 5
     },
     {
       "key": "cape verde",
@@ -521,16 +521,16 @@
       "count": 2
     },
     {
+      "key": "uganda",
+      "label": "Uganda",
+      "tons": 29925.97,
+      "count": 4
+    },
+    {
       "key": "lithuania",
       "label": "Lituania",
       "tons": 27096.78,
       "count": 2
-    },
-    {
-      "key": "uganda",
-      "label": "Uganda",
-      "tons": 23511.2,
-      "count": 3
     },
     {
       "key": "liberia",
@@ -591,8 +591,8 @@
   "ar_count": 4,
   "unknown_tons": 1659179.19,
   "unknown_count": 67,
-  "ignored_non_grain_tn": 22890414.58,
-  "ignored_non_grain_count": 1371,
-  "total_export_tons": 107427680.69,
-  "rows": 5388
+  "ignored_non_grain_tn": 22914914.58,
+  "ignored_non_grain_count": 1372,
+  "total_export_tons": 107740147.95,
+  "rows": 5404
 }
