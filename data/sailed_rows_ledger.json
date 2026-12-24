@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-23T12:57:08.598523-03:00",
+  "updated_at": "2026-12-24T12:56:14.521885-03:00",
   "source": "NABSA sailedYYYYMMDD.xlsx (+ vessels_sailed_update.pdf / prior1–4)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "note": "Ledger acumulativo de filas SAILED NABSA. Histórico vía xlsx bajo /SAILED/sailedYYYYMMDD.xlsx; el PDF diario es rolling (~mes). Este JSON crece con cada refresh (dedupe) y alimenta sailed_destinations_ytd.json. No inventa meses faltantes.",
-  "row_count": 6846,
+  "row_count": 6871,
   "rows": {
     "2026-01-02|BOCHEM HOUSTON|SAN LORENZO|DEMPA SAN MARTIN|2080.00|SUN FLOWER OIL (HIGHOLEIC)|MEXICO": {
       "date": "2026-01-02",
@@ -73310,6 +73310,17 @@
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
     },
+    "2026-12-10|UMA NAREE|NECOCHEA / QUEQUEN|BERTH 4 / 5 (QUEQUEN) (TERMINAL QUEQUEN)|18460.00|WHEAT|INDONESIA": {
+      "date": "2026-12-10",
+      "tons": 18460.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 4 / 5 (QUEQUEN) (TERMINAL QUEQUEN)",
+      "vessel": "UMA NAREE",
+      "origin": "ARGENTINA",
+      "destination": "INDONESIA"
+    },
     "2026-12-10|VITAKOSMOS|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|20939.00|CORN|VIETNAM": {
       "date": "2026-12-10",
       "tons": 20939.0,
@@ -73442,6 +73453,17 @@
       "origin": "UNITED STATES",
       "destination": "PARAGUAY"
     },
+    "2026-12-11|ELLAN MANX|NECOCHEA / QUEQUEN|BERTH 3 ELEVATOR (QUEQUEN) A.C.A. TERMINAL|26336.00|CORN|PHILIPPINES": {
+      "date": "2026-12-11",
+      "tons": 26336.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 3 ELEVATOR (QUEQUEN) A.C.A. TERMINAL",
+      "vessel": "ELLAN MANX",
+      "origin": "ARGENTINA",
+      "destination": "PHILIPPINES"
+    },
     "2026-12-11|GNG CONCORD 2|BAHIA BLANCA|ADM AGRO (EX TOEPFER BAHIA BLANCA)|21999.65|WHEAT|CHINA": {
       "date": "2026-12-11",
       "tons": 21999.65,
@@ -73496,6 +73518,50 @@
       "vessel": "HANZE GDANSK",
       "origin": "NOT AVAILABLE",
       "destination": "NOT AVAILABLE"
+    },
+    "2026-12-11|HONG FU|NECOCHEA / QUEQUEN|BERTH 1 OPEN QUAY (QUEQUEN)  (SITIO 0 DE QUEQUEN TERMINAL)|31736.00|SOYA BEAN|CHINA": {
+      "date": "2026-12-11",
+      "tons": 31736.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 1 OPEN QUAY (QUEQUEN)  (SITIO 0 DE QUEQUEN TERMINAL)",
+      "vessel": "HONG FU",
+      "origin": "ARGENTINA",
+      "destination": "CHINA"
+    },
+    "2026-12-11|HONG FU|NECOCHEA / QUEQUEN|BERTH 1 OPEN QUAY (QUEQUEN)  (SITIO 0 DE QUEQUEN TERMINAL)|6000.00|SOYA BEAN|CHINA": {
+      "date": "2026-12-11",
+      "tons": 6000.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 1 OPEN QUAY (QUEQUEN)  (SITIO 0 DE QUEQUEN TERMINAL)",
+      "vessel": "HONG FU",
+      "origin": "ARGENTINA",
+      "destination": "CHINA"
+    },
+    "2026-12-11|HONG FU|NECOCHEA / QUEQUEN|BERTH 1 OPEN QUAY (QUEQUEN) (SITIO 0 DE QUEQUEN TERMINAL)|31736.00|SOYA BEAN|CHINA": {
+      "date": "2026-12-11",
+      "tons": 31736.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 1 OPEN QUAY (QUEQUEN) (SITIO 0 DE QUEQUEN TERMINAL)",
+      "vessel": "HONG FU",
+      "origin": "ARGENTINA",
+      "destination": "CHINA"
+    },
+    "2026-12-11|HONG FU|NECOCHEA / QUEQUEN|BERTH 1 OPEN QUAY (QUEQUEN) (SITIO 0 DE QUEQUEN TERMINAL)|6000.00|SOYA BEAN|CHINA": {
+      "date": "2026-12-11",
+      "tons": 6000.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 1 OPEN QUAY (QUEQUEN) (SITIO 0 DE QUEQUEN TERMINAL)",
+      "vessel": "HONG FU",
+      "origin": "ARGENTINA",
+      "destination": "CHINA"
     },
     "2026-12-11|MOUNT HIKURANGI|ROSARIO|CARGILL VGG VILLA GOBERNADOR GALVEZ|26240.52|SOYBEANMEAL|GHANA": {
       "date": "2026-12-11",
@@ -73650,6 +73716,28 @@
       "vessel": "MILOS I",
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
+    },
+    "2026-12-12|MOONBEAM|NECOCHEA / QUEQUEN|BERTH 1 OPEN QUAY (QUEQUEN)  (SITIO 0 DE QUEQUEN TERMINAL)|10766.00|SOYA BEAN|PERU": {
+      "date": "2026-12-12",
+      "tons": 10766.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 1 OPEN QUAY (QUEQUEN)  (SITIO 0 DE QUEQUEN TERMINAL)",
+      "vessel": "MOONBEAM",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
+    },
+    "2026-12-12|MOONBEAM|NECOCHEA / QUEQUEN|BERTH 1 OPEN QUAY (QUEQUEN) (SITIO 0 DE QUEQUEN TERMINAL)|10766.00|SOYA BEAN|PERU": {
+      "date": "2026-12-12",
+      "tons": 10766.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 1 OPEN QUAY (QUEQUEN) (SITIO 0 DE QUEQUEN TERMINAL)",
+      "vessel": "MOONBEAM",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
     },
     "2026-12-12|OCEAN LORRY|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|23750.00|WHEAT|CHINA": {
       "date": "2026-12-12",
@@ -74234,6 +74322,17 @@
       "origin": "NOT AVAILABLE",
       "destination": "URUGUAY"
     },
+    "2026-12-15|S RUMBA|NECOCHEA / QUEQUEN|BERTH 4 / 5 (QUEQUEN) (TERMINAL QUEQUEN)|19763.00|SUN FLOWER MEAL PELLETS|UNITED KINGDOM": {
+      "date": "2026-12-15",
+      "tons": 19763.0,
+      "cargo_raw": "SUN FLOWER MEAL PELLETS",
+      "commodity": "girasol",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 4 / 5 (QUEQUEN) (TERMINAL QUEQUEN)",
+      "vessel": "S RUMBA",
+      "origin": "ARGENTINA",
+      "destination": "UNITED KINGDOM"
+    },
     "2026-12-15|SAKIZAYA UNICORN|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|33574.00|CORN|VIETNAM": {
       "date": "2026-12-15",
       "tons": 33574.0,
@@ -74376,6 +74475,17 @@
       "vessel": "DUCHESS LILY",
       "origin": "ARGENTINA",
       "destination": "INDONESIA"
+    },
+    "2026-12-16|GUANG BO|NECOCHEA / QUEQUEN|BERTH 3 ELEVATOR (QUEQUEN) A.C.A. TERMINAL|40495.00|SOYA BEAN|CHINA": {
+      "date": "2026-12-16",
+      "tons": 40495.0,
+      "cargo_raw": "SOYA BEAN",
+      "commodity": "soja",
+      "port": "NECOCHEA / QUEQUEN",
+      "terminal": "BERTH 3 ELEVATOR (QUEQUEN) A.C.A. TERMINAL",
+      "vessel": "GUANG BO",
+      "origin": "ARGENTINA",
+      "destination": "CHINA"
     },
     "2026-12-16|JIANGMEN TRADER|NUEVA PALMIRA(R.O.U.)|TERMINAL NAVIOS NORTH|25000.00|SOYBEANMEAL|NOT AVAILABLE": {
       "date": "2026-12-16",
@@ -75004,6 +75114,17 @@
       "origin": "ARGENTINA",
       "destination": "BANGLADESH"
     },
+    "2026-12-19|VILLA DESTE|DEL GUAZU|DEL GUAZU TERMINAL DEL GUAZU PIER 1/2|8000.00|RICE|NETHERLANDS": {
+      "date": "2026-12-19",
+      "tons": 8000.0,
+      "cargo_raw": "RICE",
+      "commodity": "otro",
+      "port": "DEL GUAZU",
+      "terminal": "DEL GUAZU TERMINAL DEL GUAZU PIER 1/2",
+      "vessel": "VILLA DESTE",
+      "origin": "ARGENTINA",
+      "destination": "NETHERLANDS"
+    },
     "2026-12-19|YUAN HAI QING HAN|SAN LORENZO|COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)|3000.00|WHEAT|INDONESIA": {
       "date": "2026-12-19",
       "tons": 3000.0,
@@ -75158,6 +75279,17 @@
       "origin": "URUGUAY",
       "destination": "TURKEY"
     },
+    "2026-12-20|ORIONI|SAN LORENZO|COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)|32058.53|WHEAT|ALGERIA": {
+      "date": "2026-12-20",
+      "tons": 32058.53,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "SAN LORENZO",
+      "terminal": "COFCO INTL. SOUTH BERTH (EX COFCO SOUTH)",
+      "vessel": "ORIONI",
+      "origin": "ARGENTINA",
+      "destination": "ALGERIA"
+    },
     "2026-12-20|SAGA IKEBANA|NUEVA PALMIRA(R.O.U.)|ONTUR EXTERNAL PIER|7000.00|WOOD PULP|NOT AVAILABLE": {
       "date": "2026-12-20",
       "tons": 7000.0,
@@ -75235,6 +75367,28 @@
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
     },
+    "2026-12-21|APOGEE ENDEAVOUR|ROSARIO|LDC TERMINAL GRAL. LAGOS|11993.75|WHEAT|BRAZIL": {
+      "date": "2026-12-21",
+      "tons": 11993.75,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "ROSARIO",
+      "terminal": "LDC TERMINAL GRAL. LAGOS",
+      "vessel": "APOGEE ENDEAVOUR",
+      "origin": "ARGENTINA",
+      "destination": "BRAZIL"
+    },
+    "2026-12-21|APOGEE ENDEAVOUR|ROSARIO|LDC TERMINAL GRAL. LAGOS|13000.00|WHEAT|BRAZIL": {
+      "date": "2026-12-21",
+      "tons": 13000.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "ROSARIO",
+      "terminal": "LDC TERMINAL GRAL. LAGOS",
+      "vessel": "APOGEE ENDEAVOUR",
+      "origin": "ARGENTINA",
+      "destination": "BRAZIL"
+    },
     "2026-12-21|BEAGLE|LIMA|DELTA DOCK LIMA|44000.00|WHEAT|VIETNAM": {
       "date": "2026-12-21",
       "tons": 44000.0,
@@ -75246,6 +75400,28 @@
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
     },
+    "2026-12-21|CHIEF SEATTLE|SAN LORENZO|SAN BENITO SAN LORENZO|33288.92|SOYBEANMEAL|TURKEY": {
+      "date": "2026-12-21",
+      "tons": 33288.92,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "SAN BENITO SAN LORENZO",
+      "vessel": "CHIEF SEATTLE",
+      "origin": "ARGENTINA",
+      "destination": "TURKEY"
+    },
+    "2026-12-21|CHIEF SEATTLE|SAN LORENZO|SAN BENITO SAN LORENZO|6599.68|SOYA HULL PELLETS|TURKEY": {
+      "date": "2026-12-21",
+      "tons": 6599.68,
+      "cargo_raw": "SOYA HULL PELLETS",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "SAN BENITO SAN LORENZO",
+      "vessel": "CHIEF SEATTLE",
+      "origin": "ARGENTINA",
+      "destination": "TURKEY"
+    },
     "2026-12-21|CSSC YUAN JING|BAHIA BLANCA|CARGILL TERMINAL PUERTO INGENIERO WHITE|39300.29|CORN|VIETNAM": {
       "date": "2026-12-21",
       "tons": 39300.29,
@@ -75256,6 +75432,28 @@
       "vessel": "CSSC YUAN JING",
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
+    },
+    "2026-12-21|INDEPENDENT|SAN LORENZO|QUEBRACHO SAN MARTIN|24882.11|CORN|PERU": {
+      "date": "2026-12-21",
+      "tons": 24882.11,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "SAN LORENZO",
+      "terminal": "QUEBRACHO SAN MARTIN",
+      "vessel": "INDEPENDENT",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
+    },
+    "2026-12-21|INDEPENDENT|SAN LORENZO|QUEBRACHO SAN MARTIN|9121.28|SOYBEANMEAL|PERU": {
+      "date": "2026-12-21",
+      "tons": 9121.28,
+      "cargo_raw": "SOYBEANMEAL",
+      "commodity": "soja",
+      "port": "SAN LORENZO",
+      "terminal": "QUEBRACHO SAN MARTIN",
+      "vessel": "INDEPENDENT",
+      "origin": "ARGENTINA",
+      "destination": "PERU"
     },
     "2026-12-21|KARAMEL|SAN LORENZO|TERMINAL 6 SOUTH BERTH SAN MARTIN|13061.38|SOYBEANMEAL|EGYPT": {
       "date": "2026-12-21",
@@ -75290,6 +75488,17 @@
       "origin": "SPAIN",
       "destination": "URUGUAY"
     },
+    "2026-12-21|SPARROWHAWK|ZARATE|VITCO BERTH 1(OCEAN) ZARATE|12000.00|ETHANOL|ARGENTINA": {
+      "date": "2026-12-21",
+      "tons": 12000.0,
+      "cargo_raw": "ETHANOL",
+      "commodity": "otro",
+      "port": "ZARATE",
+      "terminal": "VITCO BERTH 1(OCEAN) ZARATE",
+      "vessel": "SPARROWHAWK",
+      "origin": "BRAZIL",
+      "destination": "ARGENTINA"
+    },
     "2026-12-21|TIVOLI PARK|ROSARIO|CARGILL VGG VILLA GOBERNADOR GALVEZ|11500.00|SOYBEAN OIL|PERU": {
       "date": "2026-12-21",
       "tons": 11500.0,
@@ -75301,6 +75510,39 @@
       "origin": "ARGENTINA",
       "destination": "PERU"
     },
+    "2026-12-22|BELMONDO|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|19916.00|WHEAT|VIETNAM": {
+      "date": "2026-12-22",
+      "tons": 19916.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE",
+      "vessel": "BELMONDO",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
+    "2026-12-22|CL YELLOWSTONE|BAHIA BLANCA|CARGILL TERMINAL PUERTO INGENIERO WHITE|18625.81|WHEAT|BANGLADESH": {
+      "date": "2026-12-22",
+      "tons": 18625.81,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "CARGILL TERMINAL PUERTO INGENIERO WHITE",
+      "vessel": "CL YELLOWSTONE",
+      "origin": "ARGENTINA",
+      "destination": "BANGLADESH"
+    },
+    "2026-12-22|EVER MAJESTY|SAN LORENZO|A.G.D. TIMBUES|49440.66|WHEAT|KENYA": {
+      "date": "2026-12-22",
+      "tons": 49440.66,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "SAN LORENZO",
+      "terminal": "A.G.D. TIMBUES",
+      "vessel": "EVER MAJESTY",
+      "origin": "ARGENTINA",
+      "destination": "KENYA"
+    },
     "2026-12-22|TIVOLI PARK|SAN LORENZO|COFCO INTL. NORTH BERTH (EX COFCO NORTH)|7000.00|SOYBEAN OIL|PERU": {
       "date": "2026-12-22",
       "tons": 7000.0,
@@ -75311,6 +75553,39 @@
       "vessel": "TIVOLI PARK",
       "origin": "ARGENTINA",
       "destination": "PERU"
+    },
+    "2026-12-22|VALENTINA|MONTEVIDEO(R.O.U)|PIER 3-4-5 (MONTEVIDEO)|18900.00|RICE|NOT AVAILABLE": {
+      "date": "2026-12-22",
+      "tons": 18900.0,
+      "cargo_raw": "RICE",
+      "commodity": "otro",
+      "port": "MONTEVIDEO(R.O.U)",
+      "terminal": "PIER 3-4-5 (MONTEVIDEO)",
+      "vessel": "VALENTINA",
+      "origin": "URUGUAY",
+      "destination": "NOT AVAILABLE"
+    },
+    "2026-12-23|SARUS CRANE|MONTEVIDEO(R.O.U)|PIER B (MONTEVIDEO)|35000.00|SOYBEAN OIL|NOT AVAILABLE": {
+      "date": "2026-12-23",
+      "tons": 35000.0,
+      "cargo_raw": "SOYBEAN OIL",
+      "commodity": "soja",
+      "port": "MONTEVIDEO(R.O.U)",
+      "terminal": "PIER B (MONTEVIDEO)",
+      "vessel": "SARUS CRANE",
+      "origin": "NOT AVAILABLE",
+      "destination": "NOT AVAILABLE"
+    },
+    "2026-12-23|SEAJOURNEY|BAHIA BLANCA|LDC GRAIN TERMINAL PUERTO GALVAN|15150.00|WHEAT|UGANDA": {
+      "date": "2026-12-23",
+      "tons": 15150.0,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "LDC GRAIN TERMINAL PUERTO GALVAN",
+      "vessel": "SEAJOURNEY",
+      "origin": "ARGENTINA",
+      "destination": "UGANDA"
     }
   }
 }

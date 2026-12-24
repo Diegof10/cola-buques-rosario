@@ -1,13 +1,13 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-23T12:57:08.638001-03:00",
+  "updated_at": "2026-12-24T12:56:14.550838-03:00",
   "source": "NABSA vessels_sailed_update.pdf",
   "source_url": "https://www.nabsa.com.ar/assets/vessels_sailed_update.pdf",
   "products": {
-    "maiz": 1545084.98,
-    "soja": 1740217.47,
-    "trigo": 2664344.12,
-    "girasol": 35999.85,
+    "maiz": 1596303.09,
+    "soja": 1913224.35,
+    "trigo": 2842988.87,
+    "girasol": 55762.85,
     "sorgo": 40511.0,
     "cebada": 30130.0
   },
@@ -87,14 +87,14 @@
     "2026-12-10": {
       "maiz": 131028.66,
       "soja": 126369.96,
-      "trigo": 47050.0,
+      "trigo": 65510.0,
       "girasol": 1000.0,
       "sorgo": 0.0,
       "cebada": 0.0
     },
     "2026-12-11": {
-      "maiz": 34498.07,
-      "soja": 83949.86,
+      "maiz": 60834.07,
+      "soja": 121685.86,
       "trigo": 187590.59,
       "girasol": 0.0,
       "sorgo": 0.0,
@@ -102,7 +102,7 @@
     },
     "2026-12-12": {
       "maiz": 81774.28,
-      "soja": 79864.85,
+      "soja": 90630.85,
       "trigo": 132912.84,
       "girasol": 0.0,
       "sorgo": 0.0,
@@ -128,13 +128,13 @@
       "maiz": 50024.33,
       "soja": 137286.45,
       "trigo": 106905.19,
-      "girasol": 0.0,
+      "girasol": 19763.0,
       "sorgo": 0.0,
       "cebada": 0.0
     },
     "2026-12-16": {
       "maiz": 66600.56,
-      "soja": 93623.61,
+      "soja": 134118.61,
       "trigo": 168898.63,
       "girasol": 0.0,
       "sorgo": 0.0,
@@ -167,15 +167,15 @@
     "2026-12-20": {
       "maiz": 80493.69,
       "soja": 67849.91,
-      "trigo": 139906.47,
+      "trigo": 171965.0,
       "girasol": 0.0,
       "sorgo": 0.0,
       "cebada": 0.0
     },
     "2026-12-21": {
-      "maiz": 59549.99,
-      "soja": 24561.38,
-      "trigo": 44000.0,
+      "maiz": 84432.1,
+      "soja": 73571.26,
+      "trigo": 68993.75,
       "girasol": 0.0,
       "sorgo": 0.0,
       "cebada": 0.0
@@ -183,14 +183,22 @@
     "2026-12-22": {
       "maiz": 0.0,
       "soja": 7000.0,
-      "trigo": 0.0,
+      "trigo": 87982.47,
+      "girasol": 0.0,
+      "sorgo": 0.0,
+      "cebada": 0.0
+    },
+    "2026-12-23": {
+      "maiz": 0.0,
+      "soja": 35000.0,
+      "trigo": 15150.0,
       "girasol": 0.0,
       "sorgo": 0.0,
       "cebada": 0.0
     }
   },
-  "rows_in_month": 342,
-  "ignored_otro_tn": 826996.08,
+  "rows_in_month": 364,
+  "ignored_otro_tn": 865896.08,
   "unit": "t",
   "note": "Suma de toneladas SAILED NABSA (todas las filas del PDF) por commodity en el mes calendario. Complejo soja (meal/oil/bean) → soja; sun flower → girasol. Productos 'otro' no restan del stock de granos.",
   "history": {
@@ -243,7 +251,7 @@
         "cebada": 60969.24
       },
       "rows_in_month": 652,
-      "updated_at": "2026-12-23T12:57:08.639818-03:00",
+      "updated_at": "2026-12-24T12:56:14.552479-03:00",
       "source": "sailed_rows_ledger.json"
     }
   }
