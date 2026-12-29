@@ -1,76 +1,59 @@
 {
-  "updated_at": "2026-12-24T12:56:20.647774-03:00",
-  "date": "2026-12-24",
-  "source": "williams",
-  "source_url": "https://www1.williamsagroservicios.com.ar/files/camiones/2026-12-24.xls",
-  "source_note": "Rosario y aledaños, por producto real del informe. Fuente: Williams Agroservicios.",
-  "source_label": "Fuente: Williams Agroservicios",
+  "updated_at": "2026-12-29T13:09:50.297614-03:00",
+  "date": "2026-12-28",
+  "source": "magyp",
+  "source_url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/logistica/_archivos/000023_Posici%C3%B3n%20de%20Camiones%20y%20Vagones/000020_Entrada%20diaria%20de%20camiones%20y%20vagones%20a%20puertos,%20f%C3%A1bricas%20y%20molinos%20(por%20zona%20portuaria%20y%20por%20producto).php",
+  "source_note": "Rosario y aledaños (MAGyP). Mix por producto prorrateado del total nacional del día.",
   "unit": "camiones",
-  "total_camiones": 1602,
+  "total_camiones": 1817,
   "total_tn": null,
   "by_product": [
     {
       "product": "trigo",
       "label": "Trigo",
-      "camiones": 781
+      "camiones": 1109
     },
     {
       "product": "maiz",
       "label": "Maíz",
-      "camiones": 298
+      "camiones": 237
     },
     {
       "product": "sorgo",
       "label": "Sorgo",
-      "camiones": 0
+      "camiones": 4
     },
     {
       "product": "cebada",
       "label": "Cebada",
-      "camiones": 0
+      "camiones": 283
     },
     {
       "product": "soja",
       "label": "Soja",
-      "camiones": 440
+      "camiones": 158
     },
     {
       "product": "girasol",
       "label": "Girasol",
-      "camiones": 83
+      "camiones": 26
     }
   ],
   "by_zone": [
     {
       "zone": "Rosario y aledaños",
-      "camiones": 1602,
+      "camiones": 1817,
       "by_product": {
-        "trigo": 781,
-        "maiz": 298,
-        "sorgo": 0,
-        "cebada": 0,
-        "soja": 440,
-        "girasol": 83
+        "trigo": 1109,
+        "maiz": 237,
+        "sorgo": 4,
+        "cebada": 283,
+        "soja": 158,
+        "girasol": 26
       }
     }
   ],
   "history_7d": [
-    {
-      "date": "2026-12-18",
-      "camiones": 5604
-    },
-    {
-      "date": "2026-12-19",
-      "camiones": 3840
-    },
-    {
-      "date": "2026-12-20",
-      "camiones": 1362
-    },
-    {
-      "date": "2026-12-21",
-      "camiones": 2628
-    },
     {
       "date": "2026-12-22",
       "camiones": 3882
@@ -82,232 +65,45 @@
     {
       "date": "2026-12-24",
       "camiones": 1602
+    },
+    {
+      "date": "2026-12-25",
+      "camiones": 0
+    },
+    {
+      "date": "2026-12-26",
+      "camiones": 0
+    },
+    {
+      "date": "2026-12-27",
+      "camiones": 0
+    },
+    {
+      "date": "2026-12-28",
+      "camiones": 1817
     }
   ],
-  "national_total": 2524,
+  "national_total": 4480,
   "raw": {
-    "page_month": "2026-12",
-    "date_cell": "2026-12-24",
+    "page_month": "2026-10",
+    "date_cell": "28-dic",
     "zones": {
-      "rosario": 1602,
-      "darsena": 30,
-      "necochea": 303,
-      "bahia_blanca": 589,
-      "zones_total": 2524
-    },
-    "zones_by_product": {
-      "rosario": {
-        "trigo": 781,
-        "maiz": 298,
-        "sorgo": 0,
-        "cebada": 0,
-        "soja": 440,
-        "girasol": 83
-      },
-      "darsena": {
-        "trigo": 0,
-        "maiz": 30,
-        "sorgo": 0,
-        "cebada": 0,
-        "soja": 0,
-        "girasol": 0
-      },
-      "necochea": {
-        "trigo": 82,
-        "maiz": 97,
-        "sorgo": 0,
-        "cebada": 124,
-        "soja": 0,
-        "girasol": 0
-      },
-      "bahia_blanca": {
-        "trigo": 385,
-        "maiz": 118,
-        "sorgo": 0,
-        "cebada": 86,
-        "soja": 0,
-        "girasol": 0
-      }
+      "rosario": 1817,
+      "darsena": 408,
+      "necochea": 939,
+      "bahia_blanca": 1316,
+      "zones_total": 4480
     },
     "national_products": {
-      "trigo": 1248,
-      "maiz": 543,
-      "sorgo": 0,
-      "cebada": 210,
-      "soja": 440,
-      "girasol": 83
+      "trigo": 2734,
+      "maiz": 584,
+      "sorgo": 11,
+      "cebada": 697,
+      "soja": 389,
+      "girasol": 65
     },
-    "vagones": null,
-    "vagones_source": null,
-    "days_parsed": 11,
-    "williams_days": [
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24"
-    ],
-    "national_days": [
-      {
-        "date": "2026-12-14",
-        "products": {
-          "trigo": 1104,
-          "maiz": 963,
-          "sorgo": 10,
-          "cebada": 189,
-          "soja": 662,
-          "girasol": 50
-        },
-        "national_total": 2978,
-        "rosario": 2018,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-15",
-        "products": {
-          "trigo": 2027,
-          "maiz": 1151,
-          "sorgo": 1,
-          "cebada": 218,
-          "soja": 915,
-          "girasol": 52
-        },
-        "national_total": 4364,
-        "rosario": 3376,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-16",
-        "products": {
-          "trigo": 2971,
-          "maiz": 1523,
-          "sorgo": 0,
-          "cebada": 301,
-          "soja": 1186,
-          "girasol": 42
-        },
-        "national_total": 6023,
-        "rosario": 4685,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-17",
-        "products": {
-          "trigo": 3557,
-          "maiz": 1691,
-          "sorgo": 2,
-          "cebada": 477,
-          "soja": 1634,
-          "girasol": 59
-        },
-        "national_total": 7420,
-        "rosario": 5454,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-18",
-        "products": {
-          "trigo": 3530,
-          "maiz": 1688,
-          "sorgo": 3,
-          "cebada": 626,
-          "soja": 1724,
-          "girasol": 58
-        },
-        "national_total": 7629,
-        "rosario": 5604,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-19",
-        "products": {
-          "trigo": 2370,
-          "maiz": 1358,
-          "sorgo": 2,
-          "cebada": 348,
-          "soja": 1115,
-          "girasol": 97
-        },
-        "national_total": 5290,
-        "rosario": 3840,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-20",
-        "products": {
-          "trigo": 769,
-          "maiz": 381,
-          "sorgo": 0,
-          "cebada": 153,
-          "soja": 403,
-          "girasol": 82
-        },
-        "national_total": 1788,
-        "rosario": 1362,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-21",
-        "products": {
-          "trigo": 2447,
-          "maiz": 878,
-          "sorgo": 4,
-          "cebada": 559,
-          "soja": 637,
-          "girasol": 81
-        },
-        "national_total": 4606,
-        "rosario": 2628,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-22",
-        "products": {
-          "trigo": 2906,
-          "maiz": 1143,
-          "sorgo": 1,
-          "cebada": 858,
-          "soja": 1010,
-          "girasol": 130
-        },
-        "national_total": 6048,
-        "rosario": 3882,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-23",
-        "products": {
-          "trigo": 3218,
-          "maiz": 1500,
-          "sorgo": 2,
-          "cebada": 729,
-          "soja": 1132,
-          "girasol": 173
-        },
-        "national_total": 6754,
-        "rosario": 4172,
-        "source": "williams"
-      },
-      {
-        "date": "2026-12-24",
-        "products": {
-          "trigo": 1248,
-          "maiz": 543,
-          "sorgo": 0,
-          "cebada": 210,
-          "soja": 440,
-          "girasol": 83
-        },
-        "national_total": 2524,
-        "rosario": 1602,
-        "source": "williams"
-      }
-    ]
+    "vagones": 243,
+    "days_parsed": 28,
+    "national_days": []
   }
 }
