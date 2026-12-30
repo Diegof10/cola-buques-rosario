@@ -1,26 +1,26 @@
 {
   "year": 2026,
   "from": "2026-01-02",
-  "through": "2026-12-28",
-  "updated_at": "2026-12-29T13:09:46.075213-03:00",
+  "through": "2026-12-29",
+  "updated_at": "2026-12-30T12:55:39.400292-03:00",
   "source": "sailed_rows_ledger.json (NABSA sailed xlsx archive + vessels_sailed_update.pdf + priors)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "unit": "t",
-  "note": "Acumulado de embarques SAILED NABSA por destino — solo granos (maíz/soja/trigo/girasol/sorgo/cebada; excluye iron ore y no-granos). Excluye Argentina descarga. Cobertura = fechas presentes en el ledger (2026-01-02 → 2026-12-28). Fuente: xlsx históricos (https://www.nabsa.com.ar/SAILED/sailedYYYYMMDD.xlsx) + PDF/xlsx diario. El ledger crece con cada refresh (dedupe por clave estable).",
+  "note": "Acumulado de embarques SAILED NABSA por destino — solo granos (maíz/soja/trigo/girasol/sorgo/cebada; excluye iron ore y no-granos). Excluye Argentina descarga. Cobertura = fechas presentes en el ledger (2026-01-02 → 2026-12-29). Fuente: xlsx históricos (https://www.nabsa.com.ar/SAILED/sailedYYYYMMDD.xlsx) + PDF/xlsx diario. El ledger crece con cada refresh (dedupe por clave estable).",
   "grains_only": true,
   "coverage_complete_ytd": false,
   "exports": [
     {
       "key": "vietnam",
       "label": "Vietnam",
-      "tons": 14011976.45,
-      "count": 471
+      "tons": 14085900.11,
+      "count": 476
     },
     {
       "key": "china",
       "label": "China",
-      "tons": 9782986.36,
-      "count": 311
+      "tons": 9827524.36,
+      "count": 313
     },
     {
       "key": "peru",
@@ -49,14 +49,14 @@
     {
       "key": "india",
       "label": "India",
-      "tons": 4300719.96,
-      "count": 479
+      "tons": 4324179.96,
+      "count": 482
     },
     {
       "key": "malaysia",
       "label": "Malasia",
-      "tons": 4297515.38,
-      "count": 186
+      "tons": 4317184.02,
+      "count": 187
     },
     {
       "key": "algeria",
@@ -67,8 +67,8 @@
     {
       "key": "chile",
       "label": "Chile",
-      "tons": 3722132.47,
-      "count": 203
+      "tons": 3808301.42,
+      "count": 205
     },
     {
       "key": "morocco",
@@ -97,8 +97,8 @@
     {
       "key": "turkey",
       "label": "Turquía",
-      "tons": 2301508.93,
-      "count": 78
+      "tons": 2341107.53,
+      "count": 79
     },
     {
       "key": "philippines",
@@ -119,16 +119,16 @@
       "count": 79
     },
     {
+      "key": "spain",
+      "label": "España",
+      "tons": 1572750.3,
+      "count": 91
+    },
+    {
       "key": "ireland",
       "label": "Irlanda",
       "tons": 1554621.63,
       "count": 153
-    },
-    {
-      "key": "spain",
-      "label": "España",
-      "tons": 1532250.3,
-      "count": 90
     },
     {
       "key": "netherlands",
@@ -215,6 +215,12 @@
       "count": 69
     },
     {
+      "key": "yemen",
+      "label": "Yemen",
+      "tons": 563957.47,
+      "count": 24
+    },
+    {
       "key": "angola",
       "label": "Angola",
       "tons": 558386.81,
@@ -227,16 +233,16 @@
       "count": 42
     },
     {
-      "key": "yemen",
-      "label": "Yemen",
-      "tons": 533427.52,
-      "count": 23
-    },
-    {
       "key": "lebanon",
       "label": "Lebanon",
       "tons": 505657.19,
       "count": 37
+    },
+    {
+      "key": "kenya",
+      "label": "Kenya",
+      "tons": 483742.97,
+      "count": 16
     },
     {
       "key": "tunisia",
@@ -261,12 +267,6 @@
       "label": "Libia",
       "tons": 416908.55,
       "count": 24
-    },
-    {
-      "key": "kenya",
-      "label": "Kenya",
-      "tons": 398697.02,
-      "count": 14
     },
     {
       "key": "israel",
@@ -299,6 +299,12 @@
       "count": 50
     },
     {
+      "key": "syria",
+      "label": "Syria",
+      "tons": 318659.13,
+      "count": 23
+    },
+    {
       "key": "denmark",
       "label": "Dinamarca",
       "tons": 291440.74,
@@ -320,12 +326,6 @@
       "key": "south africa",
       "label": "South Africa",
       "tons": 279994.95,
-      "count": 20
-    },
-    {
-      "key": "syria",
-      "label": "Syria",
-      "tons": 274618.56,
       "count": 20
     },
     {
@@ -383,6 +383,12 @@
       "count": 11
     },
     {
+      "key": "canada",
+      "label": "Canadá",
+      "tons": 179000.0,
+      "count": 13
+    },
+    {
       "key": "cyprus",
       "label": "Chipre",
       "tons": 154400.0,
@@ -393,12 +399,6 @@
       "label": "Letonia",
       "tons": 149902.15,
       "count": 7
-    },
-    {
-      "key": "canada",
-      "label": "Canadá",
-      "tons": 149000.0,
-      "count": 10
     },
     {
       "key": "georgia",
@@ -589,10 +589,10 @@
   ],
   "ar_tons": 101003.59,
   "ar_count": 4,
-  "unknown_tons": 1694179.19,
-  "unknown_count": 68,
-  "ignored_non_grain_tn": 23413289.27,
-  "ignored_non_grain_count": 1399,
-  "total_export_tons": 109665156.14,
-  "rows": 5495
+  "unknown_tons": 1718179.19,
+  "unknown_count": 69,
+  "ignored_non_grain_tn": 23631485.27,
+  "ignored_non_grain_count": 1410,
+  "total_export_tons": 110182630.46,
+  "rows": 5520
 }
