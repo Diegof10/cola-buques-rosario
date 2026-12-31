@@ -1,20 +1,20 @@
 {
   "year": 2026,
   "from": "2026-01-02",
-  "through": "2026-12-29",
-  "updated_at": "2026-12-30T12:55:39.400292-03:00",
+  "through": "2026-12-30",
+  "updated_at": "2026-12-31T12:58:50.643611-03:00",
   "source": "sailed_rows_ledger.json (NABSA sailed xlsx archive + vessels_sailed_update.pdf + priors)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "unit": "t",
-  "note": "Acumulado de embarques SAILED NABSA por destino — solo granos (maíz/soja/trigo/girasol/sorgo/cebada; excluye iron ore y no-granos). Excluye Argentina descarga. Cobertura = fechas presentes en el ledger (2026-01-02 → 2026-12-29). Fuente: xlsx históricos (https://www.nabsa.com.ar/SAILED/sailedYYYYMMDD.xlsx) + PDF/xlsx diario. El ledger crece con cada refresh (dedupe por clave estable).",
+  "note": "Acumulado de embarques SAILED NABSA por destino — solo granos (maíz/soja/trigo/girasol/sorgo/cebada; excluye iron ore y no-granos). Excluye Argentina descarga. Cobertura = fechas presentes en el ledger (2026-01-02 → 2026-12-30). Fuente: xlsx históricos (https://www.nabsa.com.ar/SAILED/sailedYYYYMMDD.xlsx) + PDF/xlsx diario. El ledger crece con cada refresh (dedupe por clave estable).",
   "grains_only": true,
   "coverage_complete_ytd": false,
   "exports": [
     {
       "key": "vietnam",
       "label": "Vietnam",
-      "tons": 14085900.11,
-      "count": 476
+      "tons": 14107310.11,
+      "count": 477
     },
     {
       "key": "china",
@@ -133,8 +133,8 @@
     {
       "key": "netherlands",
       "label": "Países Bajos",
-      "tons": 1245705.88,
-      "count": 157
+      "tons": 1267235.88,
+      "count": 159
     },
     {
       "key": "thailand",
@@ -589,10 +589,10 @@
   ],
   "ar_tons": 101003.59,
   "ar_count": 4,
-  "unknown_tons": 1718179.19,
-  "unknown_count": 69,
-  "ignored_non_grain_tn": 23631485.27,
-  "ignored_non_grain_count": 1410,
-  "total_export_tons": 110182630.46,
-  "rows": 5520
+  "unknown_tons": 1742343.47,
+  "unknown_count": 70,
+  "ignored_non_grain_tn": 23736480.55,
+  "ignored_non_grain_count": 1414,
+  "total_export_tons": 110225570.46,
+  "rows": 5524
 }

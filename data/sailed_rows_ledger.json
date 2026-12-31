@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-30T12:55:39.332888-03:00",
+  "updated_at": "2026-12-31T12:58:50.593746-03:00",
   "source": "NABSA sailedYYYYMMDD.xlsx (+ vessels_sailed_update.pdf / prior1–4)",
   "source_url": "https://www.nabsa.com.ar/SAILED/",
   "note": "Ledger acumulativo de filas SAILED NABSA. Histórico vía xlsx bajo /SAILED/sailedYYYYMMDD.xlsx; el PDF diario es rolling (~mes). Este JSON crece con cada refresh (dedupe) y alimenta sailed_destinations_ytd.json. No inventa meses faltantes.",
-  "row_count": 6930,
+  "row_count": 6938,
   "rows": {
     "2026-01-02|BOCHEM HOUSTON|SAN LORENZO|DEMPA SAN MARTIN|2080.00|SUN FLOWER OIL (HIGHOLEIC)|MEXICO": {
       "date": "2026-01-02",
@@ -76005,6 +76005,17 @@
       "origin": "ARGENTINA",
       "destination": "SYRIA"
     },
+    "2026-12-27|ADMIRAL REIWA|BAHIA BLANCA|BERTHS 2 / 3 BUNGE (EX VITERRA EX MORENO) PUERTO GALVÁN|16050.00|SUN FLOWER MEAL PELLETS|NETHERLANDS": {
+      "date": "2026-12-27",
+      "tons": 16050.0,
+      "cargo_raw": "SUN FLOWER MEAL PELLETS",
+      "commodity": "girasol",
+      "port": "BAHIA BLANCA",
+      "terminal": "BERTHS 2 / 3 BUNGE (EX VITERRA EX MORENO) PUERTO GALVÁN",
+      "vessel": "ADMIRAL REIWA",
+      "origin": "ARGENTINA",
+      "destination": "NETHERLANDS"
+    },
     "2026-12-27|AMBER BAY|CAMPANA|TCC TERMINAL|8000.00|BITUMEN|ARGENTINA": {
       "date": "2026-12-27",
       "tons": 8000.0,
@@ -76114,6 +76125,17 @@
       "vessel": "SYMI",
       "origin": "ARGENTINA",
       "destination": "VIETNAM"
+    },
+    "2026-12-28|ADMIRAL REIWA|BAHIA BLANCA|CARGILL TERMINAL PUERTO INGENIERO WHITE|5480.00|SUN FLOWER MEAL PELLETS|NETHERLANDS": {
+      "date": "2026-12-28",
+      "tons": 5480.0,
+      "cargo_raw": "SUN FLOWER MEAL PELLETS",
+      "commodity": "girasol",
+      "port": "BAHIA BLANCA",
+      "terminal": "CARGILL TERMINAL PUERTO INGENIERO WHITE",
+      "vessel": "ADMIRAL REIWA",
+      "origin": "ARGENTINA",
+      "destination": "NETHERLANDS"
     },
     "2026-12-28|GREAT INTELLIGENCE|SAN NICOLAS|SIDERAR COMMERCIAL BERTH B (QUAY NORTH) INGENIERO BUITRAGO|30000.00|STEEL BAR|ARGENTINA": {
       "date": "2026-12-28",
@@ -76225,6 +76247,28 @@
       "origin": "ARGENTINA",
       "destination": "YEMEN"
     },
+    "2026-12-29|CL HENGYANG|SAN NICOLAS|SIDERAR COAL BERTH INGENIERO BUITRAGO|40000.00|COAL|ARGENTINA": {
+      "date": "2026-12-29",
+      "tons": 40000.0,
+      "cargo_raw": "COAL",
+      "commodity": "otro",
+      "port": "SAN NICOLAS",
+      "terminal": "SIDERAR COAL BERTH INGENIERO BUITRAGO",
+      "vessel": "CL HENGYANG",
+      "origin": "UNITED STATES",
+      "destination": "ARGENTINA"
+    },
+    "2026-12-29|GOLDEN FORTUNE|BAHIA BLANCA|TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE|24164.28|WHEAT|NOT AVAILABLE": {
+      "date": "2026-12-29",
+      "tons": 24164.28,
+      "cargo_raw": "WHEAT",
+      "commodity": "trigo",
+      "port": "BAHIA BLANCA",
+      "terminal": "TERMINAL BAHIA BLANCA BERTHS 9 PUERTO INGENIERO WHITE",
+      "vessel": "GOLDEN FORTUNE",
+      "origin": "ARGENTINA",
+      "destination": "NOT AVAILABLE"
+    },
     "2026-12-29|MAERSK CYPRUS|SAN LORENZO|SAN BENITO SAN LORENZO|10000.00|NEUTRALIZED SOYBEAN OIL|CANADA": {
       "date": "2026-12-29",
       "tons": 10000.0,
@@ -76235,6 +76279,50 @@
       "vessel": "MAERSK CYPRUS",
       "origin": "ARGENTINA",
       "destination": "CANADA"
+    },
+    "2026-12-29|OKINAWA|BAHIA BLANCA|CARGILL TERMINAL PUERTO INGENIERO WHITE|21410.00|CORN|VIETNAM": {
+      "date": "2026-12-29",
+      "tons": 21410.0,
+      "cargo_raw": "CORN",
+      "commodity": "maiz",
+      "port": "BAHIA BLANCA",
+      "terminal": "CARGILL TERMINAL PUERTO INGENIERO WHITE",
+      "vessel": "OKINAWA",
+      "origin": "ARGENTINA",
+      "destination": "VIETNAM"
+    },
+    "2026-12-29|SOUTHERN PUMA|RAMALLO|BUNGE FERTILIZERS - OIL RAMALLO|9548.00|SULPHURIC ACID|ARGENTINA": {
+      "date": "2026-12-29",
+      "tons": 9548.0,
+      "cargo_raw": "SULPHURIC ACID",
+      "commodity": "otro",
+      "port": "RAMALLO",
+      "terminal": "BUNGE FERTILIZERS - OIL RAMALLO",
+      "vessel": "SOUTHERN PUMA",
+      "origin": "NORWAY",
+      "destination": "ARGENTINA"
+    },
+    "2026-12-30|IONA ISLAND|BAHIA BLANCA|LDC GRAIN TERMINAL PUERTO GALVAN|23447.28|MALT|BRAZIL": {
+      "date": "2026-12-30",
+      "tons": 23447.28,
+      "cargo_raw": "MALT",
+      "commodity": "otro",
+      "port": "BAHIA BLANCA",
+      "terminal": "LDC GRAIN TERMINAL PUERTO GALVAN",
+      "vessel": "IONA ISLAND",
+      "origin": "ARGENTINA",
+      "destination": "BRAZIL"
+    },
+    "2026-12-30|SAGA VIKING|NUEVA PALMIRA(R.O.U.)|ONTUR EXTERNAL PIER|32000.00|WOOD PULP|NOT AVAILABLE": {
+      "date": "2026-12-30",
+      "tons": 32000.0,
+      "cargo_raw": "WOOD PULP",
+      "commodity": "otro",
+      "port": "NUEVA PALMIRA(R.O.U.)",
+      "terminal": "ONTUR EXTERNAL PIER",
+      "vessel": "SAGA VIKING",
+      "origin": "URUGUAY",
+      "destination": "NOT AVAILABLE"
     }
   }
 }
