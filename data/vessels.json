@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:58:52.656483-03:00",
+  "updated_at": "2027-01-01T12:55:04.190290-03:00",
   "live": true,
   "parse_ok": true,
   "source": "NABSA vessel_update.pdf",
@@ -7,8 +7,8 @@
   "meta": {
     "source": "NABSA",
     "file": "vessel_update.pdf",
-    "header": "Line Up: December 30, 2026 Circ.Nbr.: 242",
-    "circular": "242"
+    "header": "Line Up: December 31, 2026 Circ.Nbr.: 243",
+    "circular": "243"
   },
   "sailed_pdf": true,
   "counts": {
